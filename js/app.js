@@ -717,7 +717,7 @@ $('#intro').addEventListener('keydown', endIntro);
 /* ---------- boot ---------- */
 async function boot() {
   app.innerHTML = '<div class="loading">LOADING ARCHIVE…</div>';
-  const v = '?v=1';
+  const v = '?v=2';
   const [characters, prompts, visuals, collections, tags] = await Promise.all(
     ['characters', 'prompts', 'visuals', 'collections', 'tags'].map(n =>
       fetch('data/' + n + '.json' + v).then(r => { if (!r.ok) throw new Error(n); return r.json(); })));
