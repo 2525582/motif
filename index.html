@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MOTIF — THE CREATIVE COLLECTION</title>
+<meta name="description" content="MOTIF — THE CREATIVE COLLECTION。キャラクター・プロンプト・画像が相互に繋がる総合クリエイティブアーカイブ。CHARACTERS. PROMPTS. VISUALS.">
+<meta name="theme-color" content="#101114">
+<meta property="og:title" content="MOTIF — THE CREATIVE COLLECTION">
+<meta property="og:description" content="CHARACTERS. PROMPTS. VISUALS. A COLLECTION OF CREATIVE POSSIBILITIES.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23101114'/%3E%3Ccircle cx='20' cy='20' r='6' fill='%23D83C46'/%3E%3Cpath d='M20 44V20l12 14 12-14v24' stroke='%23F1F0EC' stroke-width='5' fill='none'/%3E%3Cpath d='M8 52h48' stroke='%234778D2' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css?v=1">
+</head>
+<body>
+<div id="intro" role="button" aria-label="イントロをスキップ" tabindex="0">
+  <div class="intro-grid"></div>
+  <div class="intro-dot"></div>
+  <div class="intro-cross intro-cross-x"></div>
+  <div class="intro-cross intro-cross-y"></div>
+  <div class="intro-logo">MOTIF</div>
+  <div class="intro-sub">THE CREATIVE COLLECTION</div>
+  <div class="intro-skip">TAP TO SKIP</div>
+</div>
+
+<header id="siteHeader">
+  <a class="brand" href="#/" aria-label="MOTIF ホーム">
+    <span class="brand-mark" aria-hidden="true"><i class="bm-dot"></i>MOTIF</span>
+    <span class="brand-sub">THE CREATIVE COLLECTION</span>
+  </a>
+  <nav class="header-nav" aria-label="メインナビゲーション">
+    <a href="#/characters" data-nav="characters">CHARACTERS</a>
+    <a href="#/prompts" data-nav="prompts">PROMPTS</a>
+    <a href="#/visuals" data-nav="visuals">VISUALS</a>
+    <a href="#/discovery" data-nav="discovery">DISCOVERY</a>
+    <a href="#/about" data-nav="about">ABOUT</a>
+  </nav>
+  <div class="header-actions">
+    <a class="hbtn" href="#/search" aria-label="検索"><span class="hbtn-label">SEARCH</span><span class="hbtn-icon" aria-hidden="true"></span></a>
+    <a class="hbtn" href="#/favorites" aria-label="お気に入り"><span class="hbtn-label">FAVORITES</span><span class="hbtn-star" aria-hidden="true">☆</span><span id="favCount" class="fav-count"></span></a>
+    <button class="hbtn" id="menuBtn" type="button" aria-label="メニューを開く" aria-expanded="false"><span class="hbtn-label">MENU</span><span class="burger" aria-hidden="true"><i></i><i></i></span></button>
+  </div>
+</header>
+
+<div id="menuOverlay" hidden>
+  <div class="menu-coord" aria-hidden="true">X:000 / Y:000 — INDEX OF ARCHIVE</div>
+  <nav class="menu-nav" aria-label="全画面メニュー">
+    <a href="#/"><span class="menu-no">00</span>HOME</a>
+    <a href="#/characters"><span class="menu-no red">01</span>CHARACTERS</a>
+    <a href="#/prompts"><span class="menu-no blue">02</span>PROMPTS</a>
+    <a href="#/visuals"><span class="menu-no">03</span>VISUALS</a>
+    <a href="#/discovery"><span class="menu-no">04</span>DISCOVERY</a>
+    <a href="#/search"><span class="menu-no">05</span>SEARCH</a>
+    <a href="#/favorites"><span class="menu-no">06</span>FAVORITES</a>
+    <a href="#/collections"><span class="menu-no">07</span>COLLECTIONS</a>
+    <a href="#/about"><span class="menu-no">08</span>ABOUT</a>
+  </nav>
+  <div class="menu-foot">CHARACTERS. PROMPTS. VISUALS.<br>A COLLECTION OF CREATIVE POSSIBILITIES.</div>
+  <button id="menuClose" type="button" aria-label="メニューを閉じる">CLOSE ×</button>
+</div>
+
+<div id="transition" aria-hidden="true">
+  <div class="tr-panel"></div>
+  <div class="tr-line tr-line-red"></div>
+  <div class="tr-line tr-line-blue"></div>
+  <div class="tr-meta"><span id="trNo">00</span><span id="trTitle">HOME</span></div>
+</div>
+
+<main id="app" tabindex="-1"></main>
+
+<footer id="siteFooter">
+  <div class="foot-grid">
+    <div>
+      <div class="foot-logo">MOTIF</div>
+      <div class="foot-sub">THE CREATIVE COLLECTION</div>
+      <p class="foot-copy">CHARACTERS. PROMPTS. VISUALS.<br>A COLLECTION OF CREATIVE POSSIBILITIES.</p>
+    </div>
+    <nav class="foot-nav" aria-label="フッターナビゲーション">
+      <a href="#/characters">CHARACTERS</a>
+      <a href="#/prompts">PROMPTS</a>
+      <a href="#/visuals">VISUALS</a>
+      <a href="#/discovery">DISCOVERY</a>
+      <a href="#/search">SEARCH</a>
+      <a href="#/favorites">FAVORITES</a>
+      <a href="#/collections">COLLECTIONS</a>
+      <a href="#/about">ABOUT</a>
+      <a href="#/credits">CREDITS</a>
+    </nav>
+  </div>
+  <div class="foot-base"><span>© ぱんだ</span><span id="footCounts"></span><span class="foot-coord">GRID 24 / SCALE 1:1</span></div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/app.js?v=1"></script>
+</body>
+</html>
