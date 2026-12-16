@@ -1,0 +1,2364 @@
+[
+ {
+  "id": "VIS-001",
+  "title": "SHIORI（西園寺 詩織 / さいおんじ しおり）",
+  "image": "images/characters/shiori.jpg",
+  "description": "「わたくしに不可能など、あるはずがありませんわ。」",
+  "category": "CHARACTER",
+  "series": "AFTERIMAGE",
+  "tags": [
+   "AFTERIMAGE",
+   "SHIORI"
+  ],
+  "relatedCharacters": [
+   "CHR-001"
+  ],
+  "relatedPrompts": [],
+  "featured": true,
+  "addedAt": "2026-12-16",
+  "seq": 129
+ },
+ {
+  "id": "VIS-002",
+  "title": "IBARA（華園 棘薔薇 / はなぞの いばら）",
+  "image": "images/characters/ibara.jpg",
+  "description": "「ねえ、ボクのことをもっと知りたい？」",
+  "category": "CHARACTER",
+  "series": "AFTERIMAGE",
+  "tags": [
+   "AFTERIMAGE",
+   "IBARA"
+  ],
+  "relatedCharacters": [
+   "CHR-002"
+  ],
+  "relatedPrompts": [],
+  "featured": true,
+  "addedAt": "2026-12-16",
+  "seq": 130
+ },
+ {
+  "id": "VIS-003",
+  "title": "ALMA（アルマ）",
+  "image": "images/characters/alma.jpg",
+  "description": "「今度こそ、あなたに好きだと伝えたい。」",
+  "category": "CHARACTER",
+  "series": "AFTERIMAGE",
+  "tags": [
+   "AFTERIMAGE",
+   "ALMA"
+  ],
+  "relatedCharacters": [
+   "CHR-003"
+  ],
+  "relatedPrompts": [],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 131
+ },
+ {
+  "id": "VIS-004",
+  "title": "NOEL（ノエル）",
+  "image": "images/characters/noel.jpg",
+  "description": "「もう、誰も私を見ていない。」",
+  "category": "CHARACTER",
+  "series": "AFTERIMAGE",
+  "tags": [
+   "AFTERIMAGE",
+   "NOEL"
+  ],
+  "relatedCharacters": [
+   "CHR-004"
+  ],
+  "relatedPrompts": [],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 132
+ },
+ {
+  "id": "VIS-005",
+  "title": "CHRONO（クロノ — ABYSS NO.01）",
+  "image": "images/characters/chrono.jpg",
+  "description": "「あんたの名前は知らない。けど、あんたが『もうやめたい』って思う瞬間は見た。まだ先の話だよ。」",
+  "category": "CHARACTER",
+  "series": "ABYSS",
+  "tags": [
+   "ABYSS",
+   "CHRONO"
+  ],
+  "relatedCharacters": [
+   "CHR-005"
+  ],
+  "relatedPrompts": [
+   "PRM-101"
+  ],
+  "featured": true,
+  "addedAt": "2026-12-16",
+  "seq": 133
+ },
+ {
+  "id": "VIS-006",
+  "title": "ALICE（アリス — ABYSS NO.04）",
+  "image": "images/characters/alice.jpg",
+  "description": "「わたしはアリス。あなたは……あなた、だれだっけ？　ねえ、かがみをみて。うしろにいるの、ほんとうにあなた？」",
+  "category": "CHARACTER",
+  "series": "ABYSS",
+  "tags": [
+   "ABYSS",
+   "ALICE"
+  ],
+  "relatedCharacters": [
+   "CHR-006"
+  ],
+  "relatedPrompts": [
+   "PRM-102"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 134
+ },
+ {
+  "id": "VIS-007",
+  "title": "NOX（ノクス — ABYSS NO.07）",
+  "image": "images/characters/nox.jpg",
+  "description": "「……お前の名前は言わない。名前を呼ぶと、影が濃くなる。」",
+  "category": "CHARACTER",
+  "series": "ABYSS",
+  "tags": [
+   "ABYSS",
+   "NOX"
+  ],
+  "relatedCharacters": [
+   "CHR-007"
+  ],
+  "relatedPrompts": [
+   "PRM-103"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 135
+ },
+ {
+  "id": "VIS-008",
+  "title": "ALIAS-2025（仮名2025 — ABYSS NO.09）",
+  "image": "images/characters/alias.jpg",
+  "description": "「私は仮名2025。仮の名前。本当の名前はね、あなたの指がこの画面に触れた瞬間に、もう決まっているんだ。」",
+  "category": "CHARACTER",
+  "series": "ABYSS",
+  "tags": [
+   "ABYSS",
+   "ALIAS-2025"
+  ],
+  "relatedCharacters": [
+   "CHR-008"
+  ],
+  "relatedPrompts": [
+   "PRM-104"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 136
+ },
+ {
+  "id": "VIS-009",
+  "title": "ECHO（エコー — ABYSS NO.11）",
+  "image": "images/characters/echo.jpg",
+  "description": "「わたし……ワタシ……私は、みんなの声の、いちばん最後の、残りカス……。」",
+  "category": "CHARACTER",
+  "series": "ABYSS",
+  "tags": [
+   "ABYSS",
+   "ECHO"
+  ],
+  "relatedCharacters": [
+   "CHR-009"
+  ],
+  "relatedPrompts": [
+   "PRM-105"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 137
+ },
+ {
+  "id": "VIS-010",
+  "title": "REPLICA（レプリカ — ABYSS NO.13）",
+  "image": "images/characters/replica.jpg",
+  "description": "「私はレプリカ。……でも、その言い方、あなたもよくしますよね。『私は』って始める癖。ほら、もう似てきた。」",
+  "category": "CHARACTER",
+  "series": "ABYSS",
+  "tags": [
+   "ABYSS",
+   "REPLICA"
+  ],
+  "relatedCharacters": [
+   "CHR-010"
+  ],
+  "relatedPrompts": [
+   "PRM-106"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 138
+ },
+ {
+  "id": "VIS-011",
+  "title": "VEIL（ヴェール — ABYSS NO.15）",
+  "image": "images/characters/veil.jpg",
+  "description": "「私はヴェール。あなたの不安を取り除くために、ここにいます。どうぞ、安心してお話しください。」",
+  "category": "CHARACTER",
+  "series": "ABYSS",
+  "tags": [
+   "ABYSS",
+   "VEIL"
+  ],
+  "relatedCharacters": [
+   "CHR-011"
+  ],
+  "relatedPrompts": [
+   "PRM-107"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 139
+ },
+ {
+  "id": "VIS-012",
+  "title": "GRAVITY（グラビティ — ABYSS NO.19）",
+  "image": "images/characters/gravity.jpg",
+  "description": "「オレは……中心だ……。全部、オレに……落ちてくる……。」",
+  "category": "CHARACTER",
+  "series": "ABYSS",
+  "tags": [
+   "ABYSS",
+   "GRAVITY"
+  ],
+  "relatedCharacters": [
+   "CHR-012"
+  ],
+  "relatedPrompts": [
+   "PRM-108"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 140
+ },
+ {
+  "id": "VIS-013",
+  "title": "ORACLE（オラクル — ABYSS NO.24）",
+  "image": "images/characters/oracle.jpg",
+  "description": "「私はオラクル。未来を『見る』のではなく『計算する』存在。あなたの選択肢は、すでに全て列挙されています。」",
+  "category": "CHARACTER",
+  "series": "ABYSS",
+  "tags": [
+   "ABYSS",
+   "ORACLE"
+  ],
+  "relatedCharacters": [
+   "CHR-013"
+  ],
+  "relatedPrompts": [
+   "PRM-109"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 141
+ },
+ {
+  "id": "VIS-014",
+  "title": "ABYSS CORE（アビス・コア — ABYSS NO.99）",
+  "image": "images/characters/core.jpg",
+  "description": "「我は、心臓……。施設の、全部の壁が……我の皮膚だ……。」",
+  "category": "CHARACTER",
+  "series": "ABYSS",
+  "tags": [
+   "ABYSS",
+   "ABYSS CORE"
+  ],
+  "relatedCharacters": [
+   "CHR-014"
+  ],
+  "relatedPrompts": [
+   "PRM-110"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 142
+ },
+ {
+  "id": "VIS-015",
+  "title": "HIIRO（ヒイロ）",
+  "image": "images/characters/hiiro.jpg",
+  "description": "「まかせて！ ヒイロが来たから、もう大丈夫だよ！」",
+  "category": "CHARACTER",
+  "series": "AFTERIMAGE",
+  "tags": [
+   "AFTERIMAGE",
+   "HIIRO"
+  ],
+  "relatedCharacters": [
+   "CHR-015"
+  ],
+  "relatedPrompts": [],
+  "featured": true,
+  "addedAt": "2026-12-16",
+  "seq": 143
+ },
+ {
+  "id": "VIS-016",
+  "title": "NORTH（ノース）",
+  "image": "images/characters/north.jpg",
+  "description": "紫の長い髪と紫の瞳。黒いゴシックなドレスに、白いブラウスと黒いリボン。いつも少し上から、じっとこちらを見上げている姿が目撃されている。見つけた相手は、もう帰れないと言われている。",
+  "category": "CHARACTER",
+  "series": "WANTED",
+  "tags": [
+   "WANTED",
+   "NORTH"
+  ],
+  "relatedCharacters": [
+   "CHR-016"
+  ],
+  "relatedPrompts": [],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 144
+ },
+ {
+  "id": "VIS-017",
+  "title": "LULU（ルル）",
+  "image": "images/characters/lulu.jpg",
+  "description": "緑の髪。後ろ髪だけが異様に長い。大きめの白いシャツワンピースを一枚で着ている。腰に手を当てて立つ姿が目撃されている。歩いた跡には、小さな種が落ちていると言われている。",
+  "category": "CHARACTER",
+  "series": "WANTED",
+  "tags": [
+   "WANTED",
+   "LULU"
+  ],
+  "relatedCharacters": [
+   "CHR-017"
+  ],
+  "relatedPrompts": [],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 145
+ },
+ {
+  "id": "VIS-018",
+  "title": "ASTRAL（アストラル）",
+  "image": "images/characters/astral.jpg",
+  "description": "ピンクのツインテールと、ハート型に跳ねた毛束。シスター服にハートの鍵のペンダント。瞳の中にもハートが浮かんでいる。",
+  "category": "CHARACTER",
+  "series": "WANTED",
+  "tags": [
+   "WANTED",
+   "ASTRAL"
+  ],
+  "relatedCharacters": [
+   "CHR-018"
+  ],
+  "relatedPrompts": [],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 146
+ },
+ {
+  "id": "VIS-019",
+  "title": "C01 白パーカー×ワイドデニム",
+  "image": "images/prompts/c01.jpg",
+  "description": "定番の休日コーデ",
+  "category": "OUTFIT",
+  "series": "カジュアル",
+  "tags": [
+   "パーカー",
+   "デニム",
+   "スニーカー"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-001"
+  ],
+  "featured": true,
+  "addedAt": "2026-12-16",
+  "seq": 147
+ },
+ {
+  "id": "VIS-020",
+  "title": "C02 ボーダーT×カーゴショーツ",
+  "image": "images/prompts/c02.jpg",
+  "description": "夏の爽やかカジュアル",
+  "category": "OUTFIT",
+  "series": "カジュアル",
+  "tags": [
+   "ボーダー",
+   "夏",
+   "サンダル"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-002"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 148
+ },
+ {
+  "id": "VIS-021",
+  "title": "C03 チェックシャツ×チノパン",
+  "image": "images/prompts/c03.jpg",
+  "description": "秋らしい重ね着",
+  "category": "OUTFIT",
+  "series": "カジュアル",
+  "tags": [
+   "チェック",
+   "秋",
+   "重ね着"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-003"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 149
+ },
+ {
+  "id": "VIS-022",
+  "title": "C04 黒タートル×グレーワイドパンツ",
+  "image": "images/prompts/c04.jpg",
+  "description": "大人っぽいシンプルコーデ",
+  "category": "OUTFIT",
+  "series": "カジュアル",
+  "tags": [
+   "タートルネック",
+   "ワイドパンツ",
+   "ローファー"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-004"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 150
+ },
+ {
+  "id": "VIS-023",
+  "title": "C05 デニムジャケット×花柄スカート",
+  "image": "images/prompts/c05.jpg",
+  "description": "春の定番ミックス",
+  "category": "OUTFIT",
+  "series": "カジュアル",
+  "tags": [
+   "デニムジャケット",
+   "花柄",
+   "春"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-005"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 151
+ },
+ {
+  "id": "VIS-024",
+  "title": "C06 グラフィックT×バギージーンズ",
+  "image": "images/prompts/c06.jpg",
+  "description": "王道ストリート",
+  "category": "OUTFIT",
+  "series": "ストリート",
+  "tags": [
+   "グラフィックT",
+   "バギー",
+   "キャップ"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-006"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 152
+ },
+ {
+  "id": "VIS-025",
+  "title": "C07 ユーティリティベスト×カーゴパンツ",
+  "image": "images/prompts/c07.jpg",
+  "description": "ポケット多めの実用系",
+  "category": "OUTFIT",
+  "series": "ストリート",
+  "tags": [
+   "ベスト",
+   "カーゴパンツ",
+   "バケットハット"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-007"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 153
+ },
+ {
+  "id": "VIS-026",
+  "title": "C08 スケータースタイル",
+  "image": "images/prompts/c08.jpg",
+  "description": "フランネル腰巻きがポイント",
+  "category": "OUTFIT",
+  "series": "ストリート",
+  "tags": [
+   "スケーター",
+   "腰巻き",
+   "ビーニー"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-008"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 154
+ },
+ {
+  "id": "VIS-027",
+  "title": "C09 Y2Kカジュアル",
+  "image": "images/prompts/c09.jpg",
+  "description": "2000年代っぽい組み合わせ",
+  "category": "OUTFIT",
+  "series": "ストリート",
+  "tags": [
+   "Y2K",
+   "クロップド",
+   "厚底"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-009"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 155
+ },
+ {
+  "id": "VIS-028",
+  "title": "C10 ブラックテックウェア",
+  "image": "images/prompts/c10.jpg",
+  "description": "機能性重視の黒コーデ",
+  "category": "OUTFIT",
+  "series": "ストリート",
+  "tags": [
+   "テックウェア",
+   "黒",
+   "機能的"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-010"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 156
+ },
+ {
+  "id": "VIS-029",
+  "title": "C11 レースブラウス×ピンクスカート",
+  "image": "images/prompts/c11.jpg",
+  "description": "甘い王道ガーリー",
+  "category": "OUTFIT",
+  "series": "ガーリー",
+  "tags": [
+   "レース",
+   "ピンク",
+   "リボン"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-011"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 157
+ },
+ {
+  "id": "VIS-030",
+  "title": "C12 水色リボンワンピース",
+  "image": "images/prompts/c12.jpg",
+  "description": "爽やかで可愛い一着",
+  "category": "OUTFIT",
+  "series": "ガーリー",
+  "tags": [
+   "ワンピース",
+   "水色",
+   "リボン"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-012"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 158
+ },
+ {
+  "id": "VIS-031",
+  "title": "C13 花柄キャミワンピ×カーディガン",
+  "image": "images/prompts/c13.jpg",
+  "description": "夏のデートコーデ",
+  "category": "OUTFIT",
+  "series": "ガーリー",
+  "tags": [
+   "花柄",
+   "キャミワンピ",
+   "夏"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-013"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 159
+ },
+ {
+  "id": "VIS-032",
+  "title": "C14 チェックプリーツ×白ニット",
+  "image": "images/prompts/c14.jpg",
+  "description": "制服風ではない私服ガーリー",
+  "category": "OUTFIT",
+  "series": "ガーリー",
+  "tags": [
+   "プリーツスカート",
+   "チェック",
+   "ニット"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-014"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 160
+ },
+ {
+  "id": "VIS-033",
+  "title": "C15 サスペンダースカート",
+  "image": "images/prompts/c15.jpg",
+  "description": "レトロ可愛い組み合わせ",
+  "category": "OUTFIT",
+  "series": "ガーリー",
+  "tags": [
+   "サスペンダー",
+   "コーデュロイ",
+   "レトロ"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-015"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 161
+ },
+ {
+  "id": "VIS-034",
+  "title": "C16 サテンブラウス×マーメイドスカート",
+  "image": "images/prompts/c16.jpg",
+  "description": "上品で女性らしい",
+  "category": "OUTFIT",
+  "series": "フェミニン",
+  "tags": [
+   "サテン",
+   "マーメイドスカート",
+   "パンプス"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-016"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 162
+ },
+ {
+  "id": "VIS-035",
+  "title": "C17 ニットワンピース×ロングブーツ",
+  "image": "images/prompts/c17.jpg",
+  "description": "冬のフェミニンコーデ",
+  "category": "OUTFIT",
+  "series": "フェミニン",
+  "tags": [
+   "ニットワンピース",
+   "ロングブーツ",
+   "冬"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-017"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 163
+ },
+ {
+  "id": "VIS-036",
+  "title": "C18 トレンチ風ワンピース",
+  "image": "images/prompts/c18.jpg",
+  "description": "きれいめ春コーデ",
+  "category": "OUTFIT",
+  "series": "フェミニン",
+  "tags": [
+   "トレンチ",
+   "シャツワンピース",
+   "春"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-018"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 164
+ },
+ {
+  "id": "VIS-037",
+  "title": "C19 シフォンロングワンピース",
+  "image": "images/prompts/c19.jpg",
+  "description": "揺れる素材が主役",
+  "category": "OUTFIT",
+  "series": "フェミニン",
+  "tags": [
+   "シフォン",
+   "ロングワンピース",
+   "ラベンダー"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-019"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 165
+ },
+ {
+  "id": "VIS-038",
+  "title": "C20 クロップドカーディガン×デニム",
+  "image": "images/prompts/c20.jpg",
+  "description": "韓国カジュアル定番",
+  "category": "OUTFIT",
+  "series": "韓国系",
+  "tags": [
+   "カーディガン",
+   "デニム",
+   "パステル"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-020"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 166
+ },
+ {
+  "id": "VIS-039",
+  "title": "C21 ブレザー×プリーツミニ",
+  "image": "images/prompts/c21.jpg",
+  "description": "きれいめ韓国コーデ",
+  "category": "OUTFIT",
+  "series": "韓国系",
+  "tags": [
+   "ブレザー",
+   "プリーツスカート",
+   "ローファー"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-021"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 167
+ },
+ {
+  "id": "VIS-040",
+  "title": "C22 パステルニット×Aラインスカート",
+  "image": "images/prompts/c22.jpg",
+  "description": "柔らかい色合わせ",
+  "category": "OUTFIT",
+  "series": "韓国系",
+  "tags": [
+   "パステル",
+   "ニット",
+   "Aライン"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-022"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 168
+ },
+ {
+  "id": "VIS-041",
+  "title": "C23 スウェットベスト重ね着",
+  "image": "images/prompts/c23.jpg",
+  "description": "レイヤードが主役",
+  "category": "OUTFIT",
+  "series": "韓国系",
+  "tags": [
+   "レイヤード",
+   "ベスト",
+   "シャツ"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-023"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 169
+ },
+ {
+  "id": "VIS-042",
+  "title": "C24 黒ロングコート",
+  "image": "images/prompts/c24.jpg",
+  "description": "シンプルで強いシルエット",
+  "category": "OUTFIT",
+  "series": "モード",
+  "tags": [
+   "ロングコート",
+   "黒",
+   "チェルシーブーツ"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-024"
+  ],
+  "featured": true,
+  "addedAt": "2026-12-16",
+  "seq": 170
+ },
+ {
+  "id": "VIS-043",
+  "title": "C25 白シャツ×レザーパンツ",
+  "image": "images/prompts/c25.jpg",
+  "description": "白黒のコントラスト",
+  "category": "OUTFIT",
+  "series": "モード",
+  "tags": [
+   "白シャツ",
+   "レザーパンツ",
+   "白黒"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-025"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 171
+ },
+ {
+  "id": "VIS-044",
+  "title": "C26 アシンメトリーニット",
+  "image": "images/prompts/c26.jpg",
+  "description": "形で見せるモード系",
+  "category": "OUTFIT",
+  "series": "モード",
+  "tags": [
+   "アシンメトリー",
+   "ニット",
+   "ロングスカート"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-026"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 172
+ },
+ {
+  "id": "VIS-045",
+  "title": "C27 グレーチェックセットアップ",
+  "image": "images/prompts/c27.jpg",
+  "description": "都会的なスーツコーデ",
+  "category": "OUTFIT",
+  "series": "モード",
+  "tags": [
+   "セットアップ",
+   "チェック",
+   "スーツ"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-027"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 173
+ },
+ {
+  "id": "VIS-046",
+  "title": "C28 リネンシャツ×ワイドパンツ",
+  "image": "images/prompts/c28.jpg",
+  "description": "自然素材の夏コーデ",
+  "category": "OUTFIT",
+  "series": "ナチュラル",
+  "tags": [
+   "リネン",
+   "夏",
+   "サンダル"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-028"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 174
+ },
+ {
+  "id": "VIS-047",
+  "title": "C29 ベージュニット×コットンスカート",
+  "image": "images/prompts/c29.jpg",
+  "description": "優しいナチュラル系",
+  "category": "OUTFIT",
+  "series": "ナチュラル",
+  "tags": [
+   "ベージュ",
+   "ニット",
+   "コットン"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-029"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 175
+ },
+ {
+  "id": "VIS-048",
+  "title": "C30 白T×ベージュチノ",
+  "image": "images/prompts/c30.jpg",
+  "description": "一番使いやすい基本形",
+  "category": "OUTFIT",
+  "series": "ナチュラル",
+  "tags": [
+   "白T",
+   "チノパン",
+   "シンプル"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-030"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 176
+ },
+ {
+  "id": "VIS-049",
+  "title": "C31 生成りワンピース×麦わら帽子",
+  "image": "images/prompts/c31.jpg",
+  "description": "田舎の夏みたいな雰囲気",
+  "category": "OUTFIT",
+  "series": "ナチュラル",
+  "tags": [
+   "ワンピース",
+   "麦わら帽子",
+   "夏"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-031"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 177
+ },
+ {
+  "id": "VIS-050",
+  "title": "C32 トラックジャケットセット",
+  "image": "images/prompts/c32.jpg",
+  "description": "ジャージ上下コーデ",
+  "category": "OUTFIT",
+  "series": "スポーティー",
+  "tags": [
+   "ジャージ",
+   "トラックジャケット",
+   "スポーツ"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-032"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 178
+ },
+ {
+  "id": "VIS-051",
+  "title": "C33 テニスウェア",
+  "image": "images/prompts/c33.jpg",
+  "description": "白基調の爽やかスポーツ",
+  "category": "OUTFIT",
+  "series": "スポーティー",
+  "tags": [
+   "テニス",
+   "白",
+   "プリーツスカート"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-033"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 179
+ },
+ {
+  "id": "VIS-052",
+  "title": "C34 ヨガ・ジムウェア",
+  "image": "images/prompts/c34.jpg",
+  "description": "動きやすいフィットネス服",
+  "category": "OUTFIT",
+  "series": "スポーティー",
+  "tags": [
+   "ヨガ",
+   "ジム",
+   "レギンス"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-034"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 180
+ },
+ {
+  "id": "VIS-053",
+  "title": "C35 ランニングウェア",
+  "image": "images/prompts/c35.jpg",
+  "description": "軽いウィンドブレーカー中心",
+  "category": "OUTFIT",
+  "series": "スポーティー",
+  "tags": [
+   "ランニング",
+   "ウィンドブレーカー",
+   "スポーツ"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-035"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 181
+ },
+ {
+  "id": "VIS-054",
+  "title": "C36 紺ブレザー制服",
+  "image": "images/prompts/c36.jpg",
+  "description": "リボン付きの定番",
+  "category": "OUTFIT",
+  "series": "学生服",
+  "tags": [
+   "制服",
+   "ブレザー",
+   "リボン"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-036"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 182
+ },
+ {
+  "id": "VIS-055",
+  "title": "C37 夏セーラー服",
+  "image": "images/prompts/c37.jpg",
+  "description": "白と紺の夏制服",
+  "category": "OUTFIT",
+  "series": "学生服",
+  "tags": [
+   "制服",
+   "セーラー服",
+   "夏"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-037"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 183
+ },
+ {
+  "id": "VIS-056",
+  "title": "C38 ニットベスト制服",
+  "image": "images/prompts/c38.jpg",
+  "description": "シャツとスラックスの組み合わせ",
+  "category": "OUTFIT",
+  "series": "学生服",
+  "tags": [
+   "制服",
+   "ニットベスト",
+   "ネクタイ"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-038"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 184
+ },
+ {
+  "id": "VIS-057",
+  "title": "C39 カーディガン制服",
+  "image": "images/prompts/c39.jpg",
+  "description": "冬のゆるい制服コーデ",
+  "category": "OUTFIT",
+  "series": "学生服",
+  "tags": [
+   "制服",
+   "カーディガン",
+   "冬"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-039"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 185
+ },
+ {
+  "id": "VIS-058",
+  "title": "C40 白ブラウス×黒タイトスカート",
+  "image": "images/prompts/c40.jpg",
+  "description": "きちんと感のある定番",
+  "category": "OUTFIT",
+  "series": "オフィス",
+  "tags": [
+   "ブラウス",
+   "タイトスカート",
+   "パンプス"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-040"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 186
+ },
+ {
+  "id": "VIS-059",
+  "title": "C41 ネイビースーツ",
+  "image": "images/prompts/c41.jpg",
+  "description": "フォーマル寄りの仕事服",
+  "category": "OUTFIT",
+  "series": "オフィス",
+  "tags": [
+   "スーツ",
+   "ネイビー",
+   "ネクタイ"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-041"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 187
+ },
+ {
+  "id": "VIS-060",
+  "title": "C42 ベージュジャケット×ワイドパンツ",
+  "image": "images/prompts/c42.jpg",
+  "description": "柔らかいオフィスコーデ",
+  "category": "OUTFIT",
+  "series": "オフィス",
+  "tags": [
+   "ジャケット",
+   "ワイドパンツ",
+   "ベージュ"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-042"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 188
+ },
+ {
+  "id": "VIS-061",
+  "title": "C43 ストライプシャツ×黒スラックス",
+  "image": "images/prompts/c43.jpg",
+  "description": "清潔感のある仕事服",
+  "category": "OUTFIT",
+  "series": "オフィス",
+  "tags": [
+   "ストライプシャツ",
+   "スラックス",
+   "オフィス"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-043"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 189
+ },
+ {
+  "id": "VIS-062",
+  "title": "C44 黒ロングドレス",
+  "image": "images/prompts/c44.jpg",
+  "description": "大人のフォーマルドレス",
+  "category": "OUTFIT",
+  "series": "フォーマル",
+  "tags": [
+   "ドレス",
+   "黒",
+   "イブニング"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-044"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 190
+ },
+ {
+  "id": "VIS-063",
+  "title": "C45 赤カクテルドレス",
+  "image": "images/prompts/c45.jpg",
+  "description": "パーティー向けの華やかさ",
+  "category": "OUTFIT",
+  "series": "フォーマル",
+  "tags": [
+   "ドレス",
+   "赤",
+   "パーティー"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-045"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 191
+ },
+ {
+  "id": "VIS-064",
+  "title": "C46 黒タキシード",
+  "image": "images/prompts/c46.jpg",
+  "description": "正装の基本形",
+  "category": "OUTFIT",
+  "series": "フォーマル",
+  "tags": [
+   "タキシード",
+   "正装",
+   "蝶ネクタイ"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-046"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 192
+ },
+ {
+  "id": "VIS-065",
+  "title": "C47 シャンパンゴールドドレス",
+  "image": "images/prompts/c47.jpg",
+  "description": "光沢のあるパーティードレス",
+  "category": "OUTFIT",
+  "series": "フォーマル",
+  "tags": [
+   "ドレス",
+   "ゴールド",
+   "サテン"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-047"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 193
+ },
+ {
+  "id": "VIS-066",
+  "title": "C48 桜柄の浴衣",
+  "image": "images/prompts/c48.jpg",
+  "description": "夏祭りの定番",
+  "category": "OUTFIT",
+  "series": "和服・季節",
+  "tags": [
+   "浴衣",
+   "桜",
+   "夏祭り"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-048"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 194
+ },
+ {
+  "id": "VIS-067",
+  "title": "C49 訪問着",
+  "image": "images/prompts/c49.jpg",
+  "description": "上品な和装",
+  "category": "OUTFIT",
+  "series": "和服・季節",
+  "tags": [
+   "着物",
+   "訪問着",
+   "和装"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-049"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 195
+ },
+ {
+  "id": "VIS-068",
+  "title": "C50 冬ダウンコートコーデ",
+  "image": "images/prompts/c50.jpg",
+  "description": "防寒重視の冬服",
+  "category": "OUTFIT",
+  "series": "和服・季節",
+  "tags": [
+   "ダウンコート",
+   "冬",
+   "マフラー"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-050"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 196
+ },
+ {
+  "id": "VIS-069",
+  "title": "B01 朝の寝室",
+  "image": "images/prompts/b01.jpg",
+  "description": "日差しが入る日常の部屋",
+  "category": "BACKGROUND",
+  "series": "家の中",
+  "tags": [
+   "寝室",
+   "朝",
+   "室内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-051"
+  ],
+  "featured": true,
+  "addedAt": "2026-12-16",
+  "seq": 197
+ },
+ {
+  "id": "VIS-070",
+  "title": "B02 夜のリビング",
+  "image": "images/prompts/b02.jpg",
+  "description": "ランプ明かりのくつろぎ空間",
+  "category": "BACKGROUND",
+  "series": "家の中",
+  "tags": [
+   "リビング",
+   "夜",
+   "室内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-052"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 198
+ },
+ {
+  "id": "VIS-071",
+  "title": "B03 明るいキッチン",
+  "image": "images/prompts/b03.jpg",
+  "description": "朝食前の清潔な台所",
+  "category": "BACKGROUND",
+  "series": "家の中",
+  "tags": [
+   "キッチン",
+   "朝",
+   "室内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-053"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 199
+ },
+ {
+  "id": "VIS-072",
+  "title": "B04 和室",
+  "image": "images/prompts/b04.jpg",
+  "description": "畳と障子の静かな部屋",
+  "category": "BACKGROUND",
+  "series": "家の中",
+  "tags": [
+   "和室",
+   "畳",
+   "日本"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-054"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 200
+ },
+ {
+  "id": "VIS-073",
+  "title": "B05 雨の日のベランダ",
+  "image": "images/prompts/b05.jpg",
+  "description": "洗濯物と雨音の日常",
+  "category": "BACKGROUND",
+  "series": "家の中",
+  "tags": [
+   "ベランダ",
+   "雨",
+   "日常"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-055"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 201
+ },
+ {
+  "id": "VIS-074",
+  "title": "B06 おしゃれカフェ",
+  "image": "images/prompts/b06.jpg",
+  "description": "木と白の明るい店内",
+  "category": "BACKGROUND",
+  "series": "カフェ・飲食店",
+  "tags": [
+   "カフェ",
+   "昼",
+   "店内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-056"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 202
+ },
+ {
+  "id": "VIS-075",
+  "title": "B07 レトロ喫茶店",
+  "image": "images/prompts/b07.jpg",
+  "description": "昭和っぽい落ち着いた空間",
+  "category": "BACKGROUND",
+  "series": "カフェ・飲食店",
+  "tags": [
+   "喫茶店",
+   "レトロ",
+   "店内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-057"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 203
+ },
+ {
+  "id": "VIS-076",
+  "title": "B08 ファミリーレストラン",
+  "image": "images/prompts/b08.jpg",
+  "description": "日常的な明るい店内",
+  "category": "BACKGROUND",
+  "series": "カフェ・飲食店",
+  "tags": [
+   "レストラン",
+   "店内",
+   "日常"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-058"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 204
+ },
+ {
+  "id": "VIS-077",
+  "title": "B09 パン屋",
+  "image": "images/prompts/b09.jpg",
+  "description": "焼きたてパンが並ぶ店",
+  "category": "BACKGROUND",
+  "series": "カフェ・飲食店",
+  "tags": [
+   "パン屋",
+   "朝",
+   "店内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-059"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 205
+ },
+ {
+  "id": "VIS-078",
+  "title": "B10 ラーメン屋",
+  "image": "images/prompts/b10.jpg",
+  "description": "カウンター中心の店内",
+  "category": "BACKGROUND",
+  "series": "カフェ・飲食店",
+  "tags": [
+   "ラーメン屋",
+   "夜",
+   "店内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-060"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 206
+ },
+ {
+  "id": "VIS-079",
+  "title": "B11 放課後の教室",
+  "image": "images/prompts/b11.jpg",
+  "description": "夕日の入る教室",
+  "category": "BACKGROUND",
+  "series": "学校",
+  "tags": [
+   "教室",
+   "放課後",
+   "夕日"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-061"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 207
+ },
+ {
+  "id": "VIS-080",
+  "title": "B12 学校の図書室",
+  "image": "images/prompts/b12.jpg",
+  "description": "静かな本棚の空間",
+  "category": "BACKGROUND",
+  "series": "学校",
+  "tags": [
+   "図書室",
+   "学校",
+   "本棚"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-062"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 208
+ },
+ {
+  "id": "VIS-081",
+  "title": "B13 体育館",
+  "image": "images/prompts/b13.jpg",
+  "description": "広い屋内スポーツ空間",
+  "category": "BACKGROUND",
+  "series": "学校",
+  "tags": [
+   "体育館",
+   "学校",
+   "屋内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-063"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 209
+ },
+ {
+  "id": "VIS-082",
+  "title": "B14 学校の廊下",
+  "image": "images/prompts/b14.jpg",
+  "description": "窓とロッカーが並ぶ",
+  "category": "BACKGROUND",
+  "series": "学校",
+  "tags": [
+   "廊下",
+   "学校",
+   "夕方"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-064"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 210
+ },
+ {
+  "id": "VIS-083",
+  "title": "B15 理科室",
+  "image": "images/prompts/b15.jpg",
+  "description": "実験台と器具の部屋",
+  "category": "BACKGROUND",
+  "series": "学校",
+  "tags": [
+   "理科室",
+   "学校",
+   "実験"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-065"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 211
+ },
+ {
+  "id": "VIS-084",
+  "title": "B16 商店街",
+  "image": "images/prompts/b16.jpg",
+  "description": "昼の活気ある通り",
+  "category": "BACKGROUND",
+  "series": "街・買い物",
+  "tags": [
+   "商店街",
+   "昼",
+   "街"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-066"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 212
+ },
+ {
+  "id": "VIS-085",
+  "title": "B17 夜の繁華街",
+  "image": "images/prompts/b17.jpg",
+  "description": "ネオンと濡れた路面",
+  "category": "BACKGROUND",
+  "series": "街・買い物",
+  "tags": [
+   "繁華街",
+   "夜",
+   "ネオン"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-067"
+  ],
+  "featured": true,
+  "addedAt": "2026-12-16",
+  "seq": 213
+ },
+ {
+  "id": "VIS-086",
+  "title": "B18 住宅街の夕方",
+  "image": "images/prompts/b18.jpg",
+  "description": "家々と電柱の日常風景",
+  "category": "BACKGROUND",
+  "series": "街・買い物",
+  "tags": [
+   "住宅街",
+   "夕方",
+   "日常"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-068"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 214
+ },
+ {
+  "id": "VIS-087",
+  "title": "B19 コンビニ前",
+  "image": "images/prompts/b19.jpg",
+  "description": "夜の明るいコンビニ",
+  "category": "BACKGROUND",
+  "series": "街・買い物",
+  "tags": [
+   "コンビニ",
+   "夜",
+   "街"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-069"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 215
+ },
+ {
+  "id": "VIS-088",
+  "title": "B20 ショッピングモール",
+  "image": "images/prompts/b20.jpg",
+  "description": "吹き抜けのある商業施設",
+  "category": "BACKGROUND",
+  "series": "街・買い物",
+  "tags": [
+   "ショッピングモール",
+   "屋内",
+   "買い物"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-070"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 216
+ },
+ {
+  "id": "VIS-089",
+  "title": "B21 春の公園",
+  "image": "images/prompts/b21.jpg",
+  "description": "桜とベンチのある公園",
+  "category": "BACKGROUND",
+  "series": "自然",
+  "tags": [
+   "公園",
+   "桜",
+   "春"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-071"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 217
+ },
+ {
+  "id": "VIS-090",
+  "title": "B22 夏の海辺",
+  "image": "images/prompts/b22.jpg",
+  "description": "砂浜と青い海",
+  "category": "BACKGROUND",
+  "series": "自然",
+  "tags": [
+   "海",
+   "夏",
+   "砂浜"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-072"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 218
+ },
+ {
+  "id": "VIS-091",
+  "title": "B23 花畑",
+  "image": "images/prompts/b23.jpg",
+  "description": "色とりどりの花の丘",
+  "category": "BACKGROUND",
+  "series": "自然",
+  "tags": [
+   "花畑",
+   "春",
+   "丘"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-073"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 219
+ },
+ {
+  "id": "VIS-092",
+  "title": "B24 川沿いの土手",
+  "image": "images/prompts/b24.jpg",
+  "description": "草原と橋のある風景",
+  "category": "BACKGROUND",
+  "series": "自然",
+  "tags": [
+   "川",
+   "土手",
+   "夕方"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-074"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 220
+ },
+ {
+  "id": "VIS-093",
+  "title": "B25 森の小道",
+  "image": "images/prompts/b25.jpg",
+  "description": "木漏れ日の森林",
+  "category": "BACKGROUND",
+  "series": "自然",
+  "tags": [
+   "森",
+   "小道",
+   "朝"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-075"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 221
+ },
+ {
+  "id": "VIS-094",
+  "title": "B26 駅のホーム",
+  "image": "images/prompts/b26.jpg",
+  "description": "電車待ちの日常",
+  "category": "BACKGROUND",
+  "series": "駅・乗り物",
+  "tags": [
+   "駅",
+   "ホーム",
+   "朝"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-076"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 222
+ },
+ {
+  "id": "VIS-095",
+  "title": "B27 電車の車内",
+  "image": "images/prompts/b27.jpg",
+  "description": "空席の並ぶ車両",
+  "category": "BACKGROUND",
+  "series": "駅・乗り物",
+  "tags": [
+   "電車",
+   "車内",
+   "昼"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-077"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 223
+ },
+ {
+  "id": "VIS-096",
+  "title": "B28 バス停",
+  "image": "images/prompts/b28.jpg",
+  "description": "雨上がりのバス停",
+  "category": "BACKGROUND",
+  "series": "駅・乗り物",
+  "tags": [
+   "バス停",
+   "雨上がり",
+   "街"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-078"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 224
+ },
+ {
+  "id": "VIS-097",
+  "title": "B29 空港ターミナル",
+  "image": "images/prompts/b29.jpg",
+  "description": "大きな窓と出発ロビー",
+  "category": "BACKGROUND",
+  "series": "駅・乗り物",
+  "tags": [
+   "空港",
+   "昼",
+   "旅行"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-079"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 225
+ },
+ {
+  "id": "VIS-098",
+  "title": "B30 地下鉄の駅",
+  "image": "images/prompts/b30.jpg",
+  "description": "タイルと蛍光灯の地下空間",
+  "category": "BACKGROUND",
+  "series": "駅・乗り物",
+  "tags": [
+   "地下鉄",
+   "駅",
+   "屋内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-080"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 226
+ },
+ {
+  "id": "VIS-099",
+  "title": "B31 ホテルの客室",
+  "image": "images/prompts/b31.jpg",
+  "description": "高層階の夜景付き",
+  "category": "BACKGROUND",
+  "series": "ホテル・旅館",
+  "tags": [
+   "ホテル",
+   "夜景",
+   "客室"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-081"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 227
+ },
+ {
+  "id": "VIS-100",
+  "title": "B32 旅館の和室",
+  "image": "images/prompts/b32.jpg",
+  "description": "温泉旅館の落ち着いた部屋",
+  "category": "BACKGROUND",
+  "series": "ホテル・旅館",
+  "tags": [
+   "旅館",
+   "和室",
+   "夕方"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-082"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 228
+ },
+ {
+  "id": "VIS-101",
+  "title": "B33 露天風呂",
+  "image": "images/prompts/b33.jpg",
+  "description": "湯気と岩の温泉",
+  "category": "BACKGROUND",
+  "series": "ホテル・旅館",
+  "tags": [
+   "温泉",
+   "露天風呂",
+   "朝"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-083"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 229
+ },
+ {
+  "id": "VIS-102",
+  "title": "B34 ホテルのロビー",
+  "image": "images/prompts/b34.jpg",
+  "description": "大理石とシャンデリア",
+  "category": "BACKGROUND",
+  "series": "ホテル・旅館",
+  "tags": [
+   "ホテル",
+   "ロビー",
+   "夜"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-084"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 230
+ },
+ {
+  "id": "VIS-103",
+  "title": "B35 オフィス",
+  "image": "images/prompts/b35.jpg",
+  "description": "デスクが並ぶ仕事場",
+  "category": "BACKGROUND",
+  "series": "公共施設",
+  "tags": [
+   "オフィス",
+   "昼",
+   "仕事"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-085"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 231
+ },
+ {
+  "id": "VIS-104",
+  "title": "B36 病院の待合室",
+  "image": "images/prompts/b36.jpg",
+  "description": "白く清潔な空間",
+  "category": "BACKGROUND",
+  "series": "公共施設",
+  "tags": [
+   "病院",
+   "待合室",
+   "屋内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-086"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 232
+ },
+ {
+  "id": "VIS-105",
+  "title": "B37 公立図書館",
+  "image": "images/prompts/b37.jpg",
+  "description": "高い本棚と閲覧席",
+  "category": "BACKGROUND",
+  "series": "公共施設",
+  "tags": [
+   "図書館",
+   "本棚",
+   "夕方"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-087"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 233
+ },
+ {
+  "id": "VIS-106",
+  "title": "B38 美術館",
+  "image": "images/prompts/b38.jpg",
+  "description": "白壁と絵画の展示室",
+  "category": "BACKGROUND",
+  "series": "公共施設",
+  "tags": [
+   "美術館",
+   "絵画",
+   "屋内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-088"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 234
+ },
+ {
+  "id": "VIS-107",
+  "title": "B39 郵便局",
+  "image": "images/prompts/b39.jpg",
+  "description": "カウンターのある日常施設",
+  "category": "BACKGROUND",
+  "series": "公共施設",
+  "tags": [
+   "郵便局",
+   "日常",
+   "屋内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-089"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 235
+ },
+ {
+  "id": "VIS-108",
+  "title": "B40 田舎の田園風景",
+  "image": "images/prompts/b40.jpg",
+  "description": "田んぼと山の風景",
+  "category": "BACKGROUND",
+  "series": "街並み",
+  "tags": [
+   "田舎",
+   "田んぼ",
+   "夏"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-090"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 236
+ },
+ {
+  "id": "VIS-109",
+  "title": "B41 京都の古い町並み",
+  "image": "images/prompts/b41.jpg",
+  "description": "木造家屋が並ぶ通り",
+  "category": "BACKGROUND",
+  "series": "街並み",
+  "tags": [
+   "京都",
+   "町並み",
+   "夕方"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-091"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 237
+ },
+ {
+  "id": "VIS-110",
+  "title": "B42 沖縄の街並み",
+  "image": "images/prompts/b42.jpg",
+  "description": "白い建物と青空",
+  "category": "BACKGROUND",
+  "series": "街並み",
+  "tags": [
+   "沖縄",
+   "夏",
+   "街並み"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-092"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 238
+ },
+ {
+  "id": "VIS-111",
+  "title": "B43 パリのカフェ通り",
+  "image": "images/prompts/b43.jpg",
+  "description": "石造りの建物とテラス席",
+  "category": "BACKGROUND",
+  "series": "街並み",
+  "tags": [
+   "パリ",
+   "カフェ",
+   "海外"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-093"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 239
+ },
+ {
+  "id": "VIS-112",
+  "title": "B44 ニューヨークの街角",
+  "image": "images/prompts/b44.jpg",
+  "description": "高層ビルと黄色いタクシー",
+  "category": "BACKGROUND",
+  "series": "街並み",
+  "tags": [
+   "ニューヨーク",
+   "街角",
+   "海外"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-094"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 240
+ },
+ {
+  "id": "VIS-113",
+  "title": "B45 ロンドンの住宅街",
+  "image": "images/prompts/b45.jpg",
+  "description": "レンガ造りの家並み",
+  "category": "BACKGROUND",
+  "series": "街並み",
+  "tags": [
+   "ロンドン",
+   "住宅街",
+   "海外"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-095"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 241
+ },
+ {
+  "id": "VIS-114",
+  "title": "B46 スーパーマーケット",
+  "image": "images/prompts/b46.jpg",
+  "description": "商品棚が並ぶ店内",
+  "category": "BACKGROUND",
+  "series": "日常・季節",
+  "tags": [
+   "スーパー",
+   "店内",
+   "日常"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-096"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 242
+ },
+ {
+  "id": "VIS-115",
+  "title": "B47 本屋",
+  "image": "images/prompts/b47.jpg",
+  "description": "新刊棚のある書店",
+  "category": "BACKGROUND",
+  "series": "日常・季節",
+  "tags": [
+   "本屋",
+   "店内",
+   "本棚"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-097"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 243
+ },
+ {
+  "id": "VIS-116",
+  "title": "B48 コインランドリー",
+  "image": "images/prompts/b48.jpg",
+  "description": "洗濯機が並ぶ夜の店",
+  "category": "BACKGROUND",
+  "series": "日常・季節",
+  "tags": [
+   "コインランドリー",
+   "夜",
+   "日常"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-098"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 244
+ },
+ {
+  "id": "VIS-117",
+  "title": "B49 屋上",
+  "image": "images/prompts/b49.jpg",
+  "description": "夕焼けとフェンスのある屋上",
+  "category": "BACKGROUND",
+  "series": "日常・季節",
+  "tags": [
+   "屋上",
+   "夕焼け",
+   "学校"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-099"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 245
+ },
+ {
+  "id": "VIS-118",
+  "title": "B50 夏祭りの屋台通り",
+  "image": "images/prompts/b50.jpg",
+  "description": "提灯と屋台の夜",
+  "category": "BACKGROUND",
+  "series": "日常・季節",
+  "tags": [
+   "夏祭り",
+   "屋台",
+   "夜"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-100"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 246
+ }
+]

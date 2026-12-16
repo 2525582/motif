@@ -1,0 +1,1102 @@
+[
+ {
+  "id": "TAG-001",
+  "name": "ABYSS",
+  "count": 30
+ },
+ {
+  "id": "TAG-002",
+  "name": "夏",
+  "count": 16
+ },
+ {
+  "id": "TAG-003",
+  "name": "店内",
+  "count": 14
+ },
+ {
+  "id": "TAG-004",
+  "name": "夜",
+  "count": 14
+ },
+ {
+  "id": "TAG-005",
+  "name": "屋内",
+  "count": 12
+ },
+ {
+  "id": "TAG-006",
+  "name": "朝",
+  "count": 12
+ },
+ {
+  "id": "TAG-007",
+  "name": "日常",
+  "count": 12
+ },
+ {
+  "id": "TAG-008",
+  "name": "夕方",
+  "count": 12
+ },
+ {
+  "id": "TAG-009",
+  "name": "AFTERIMAGE",
+  "count": 10
+ },
+ {
+  "id": "TAG-010",
+  "name": "学校",
+  "count": 10
+ },
+ {
+  "id": "TAG-011",
+  "name": "昼",
+  "count": 10
+ },
+ {
+  "id": "TAG-012",
+  "name": "ニット",
+  "count": 8
+ },
+ {
+  "id": "TAG-013",
+  "name": "春",
+  "count": 8
+ },
+ {
+  "id": "TAG-014",
+  "name": "制服",
+  "count": 8
+ },
+ {
+  "id": "TAG-015",
+  "name": "WANTED",
+  "count": 6
+ },
+ {
+  "id": "TAG-016",
+  "name": "チェック",
+  "count": 6
+ },
+ {
+  "id": "TAG-017",
+  "name": "ドレス",
+  "count": 6
+ },
+ {
+  "id": "TAG-018",
+  "name": "プリーツスカート",
+  "count": 6
+ },
+ {
+  "id": "TAG-019",
+  "name": "リボン",
+  "count": 6
+ },
+ {
+  "id": "TAG-020",
+  "name": "海外",
+  "count": 6
+ },
+ {
+  "id": "TAG-021",
+  "name": "街",
+  "count": 6
+ },
+ {
+  "id": "TAG-022",
+  "name": "黒",
+  "count": 6
+ },
+ {
+  "id": "TAG-023",
+  "name": "室内",
+  "count": 6
+ },
+ {
+  "id": "TAG-024",
+  "name": "冬",
+  "count": 6
+ },
+ {
+  "id": "TAG-025",
+  "name": "本棚",
+  "count": 6
+ },
+ {
+  "id": "TAG-026",
+  "name": "オフィス",
+  "count": 4
+ },
+ {
+  "id": "TAG-027",
+  "name": "カーディガン",
+  "count": 4
+ },
+ {
+  "id": "TAG-028",
+  "name": "カフェ",
+  "count": 4
+ },
+ {
+  "id": "TAG-029",
+  "name": "サテン",
+  "count": 4
+ },
+ {
+  "id": "TAG-030",
+  "name": "サンダル",
+  "count": 4
+ },
+ {
+  "id": "TAG-031",
+  "name": "スーツ",
+  "count": 4
+ },
+ {
+  "id": "TAG-032",
+  "name": "スポーツ",
+  "count": 4
+ },
+ {
+  "id": "TAG-033",
+  "name": "デニム",
+  "count": 4
+ },
+ {
+  "id": "TAG-034",
+  "name": "ネクタイ",
+  "count": 4
+ },
+ {
+  "id": "TAG-035",
+  "name": "パステル",
+  "count": 4
+ },
+ {
+  "id": "TAG-036",
+  "name": "パンプス",
+  "count": 4
+ },
+ {
+  "id": "TAG-037",
+  "name": "ブレザー",
+  "count": 4
+ },
+ {
+  "id": "TAG-038",
+  "name": "ベージュ",
+  "count": 4
+ },
+ {
+  "id": "TAG-039",
+  "name": "ベスト",
+  "count": 4
+ },
+ {
+  "id": "TAG-040",
+  "name": "ホテル",
+  "count": 4
+ },
+ {
+  "id": "TAG-041",
+  "name": "レトロ",
+  "count": 4
+ },
+ {
+  "id": "TAG-042",
+  "name": "ローファー",
+  "count": 4
+ },
+ {
+  "id": "TAG-043",
+  "name": "ワイドパンツ",
+  "count": 4
+ },
+ {
+  "id": "TAG-044",
+  "name": "ワンピース",
+  "count": 4
+ },
+ {
+  "id": "TAG-045",
+  "name": "駅",
+  "count": 4
+ },
+ {
+  "id": "TAG-046",
+  "name": "夏祭り",
+  "count": 4
+ },
+ {
+  "id": "TAG-047",
+  "name": "花柄",
+  "count": 4
+ },
+ {
+  "id": "TAG-048",
+  "name": "桜",
+  "count": 4
+ },
+ {
+  "id": "TAG-049",
+  "name": "住宅街",
+  "count": 4
+ },
+ {
+  "id": "TAG-050",
+  "name": "和室",
+  "count": 4
+ },
+ {
+  "id": "TAG-051",
+  "name": "ABYSS CORE",
+  "count": 2
+ },
+ {
+  "id": "TAG-052",
+  "name": "ALIAS-2025",
+  "count": 2
+ },
+ {
+  "id": "TAG-053",
+  "name": "ALICE",
+  "count": 2
+ },
+ {
+  "id": "TAG-054",
+  "name": "Aライン",
+  "count": 2
+ },
+ {
+  "id": "TAG-055",
+  "name": "CHRONO",
+  "count": 2
+ },
+ {
+  "id": "TAG-056",
+  "name": "ECHO",
+  "count": 2
+ },
+ {
+  "id": "TAG-057",
+  "name": "GRAVITY",
+  "count": 2
+ },
+ {
+  "id": "TAG-058",
+  "name": "NOX",
+  "count": 2
+ },
+ {
+  "id": "TAG-059",
+  "name": "ORACLE",
+  "count": 2
+ },
+ {
+  "id": "TAG-060",
+  "name": "REPLICA",
+  "count": 2
+ },
+ {
+  "id": "TAG-061",
+  "name": "VEIL",
+  "count": 2
+ },
+ {
+  "id": "TAG-062",
+  "name": "Y2K",
+  "count": 2
+ },
+ {
+  "id": "TAG-063",
+  "name": "アシンメトリー",
+  "count": 2
+ },
+ {
+  "id": "TAG-064",
+  "name": "イブニング",
+  "count": 2
+ },
+ {
+  "id": "TAG-065",
+  "name": "ウィンドブレーカー",
+  "count": 2
+ },
+ {
+  "id": "TAG-066",
+  "name": "カーゴパンツ",
+  "count": 2
+ },
+ {
+  "id": "TAG-067",
+  "name": "キッチン",
+  "count": 2
+ },
+ {
+  "id": "TAG-068",
+  "name": "キャップ",
+  "count": 2
+ },
+ {
+  "id": "TAG-069",
+  "name": "キャミワンピ",
+  "count": 2
+ },
+ {
+  "id": "TAG-070",
+  "name": "グラフィックT",
+  "count": 2
+ },
+ {
+  "id": "TAG-071",
+  "name": "クロップド",
+  "count": 2
+ },
+ {
+  "id": "TAG-072",
+  "name": "コインランドリー",
+  "count": 2
+ },
+ {
+  "id": "TAG-073",
+  "name": "コーデュロイ",
+  "count": 2
+ },
+ {
+  "id": "TAG-074",
+  "name": "ゴールド",
+  "count": 2
+ },
+ {
+  "id": "TAG-075",
+  "name": "コットン",
+  "count": 2
+ },
+ {
+  "id": "TAG-076",
+  "name": "コンビニ",
+  "count": 2
+ },
+ {
+  "id": "TAG-077",
+  "name": "サスペンダー",
+  "count": 2
+ },
+ {
+  "id": "TAG-078",
+  "name": "シフォン",
+  "count": 2
+ },
+ {
+  "id": "TAG-079",
+  "name": "ジム",
+  "count": 2
+ },
+ {
+  "id": "TAG-080",
+  "name": "ジャージ",
+  "count": 2
+ },
+ {
+  "id": "TAG-081",
+  "name": "ジャケット",
+  "count": 2
+ },
+ {
+  "id": "TAG-082",
+  "name": "シャツ",
+  "count": 2
+ },
+ {
+  "id": "TAG-083",
+  "name": "シャツワンピース",
+  "count": 2
+ },
+ {
+  "id": "TAG-084",
+  "name": "ショッピングモール",
+  "count": 2
+ },
+ {
+  "id": "TAG-085",
+  "name": "シンプル",
+  "count": 2
+ },
+ {
+  "id": "TAG-086",
+  "name": "スーパー",
+  "count": 2
+ },
+ {
+  "id": "TAG-087",
+  "name": "スケーター",
+  "count": 2
+ },
+ {
+  "id": "TAG-088",
+  "name": "ストライプシャツ",
+  "count": 2
+ },
+ {
+  "id": "TAG-089",
+  "name": "スニーカー",
+  "count": 2
+ },
+ {
+  "id": "TAG-090",
+  "name": "スラックス",
+  "count": 2
+ },
+ {
+  "id": "TAG-091",
+  "name": "セーラー服",
+  "count": 2
+ },
+ {
+  "id": "TAG-092",
+  "name": "セットアップ",
+  "count": 2
+ },
+ {
+  "id": "TAG-093",
+  "name": "タートルネック",
+  "count": 2
+ },
+ {
+  "id": "TAG-094",
+  "name": "タイトスカート",
+  "count": 2
+ },
+ {
+  "id": "TAG-095",
+  "name": "ダウンコート",
+  "count": 2
+ },
+ {
+  "id": "TAG-096",
+  "name": "タキシード",
+  "count": 2
+ },
+ {
+  "id": "TAG-097",
+  "name": "チェルシーブーツ",
+  "count": 2
+ },
+ {
+  "id": "TAG-098",
+  "name": "チノパン",
+  "count": 2
+ },
+ {
+  "id": "TAG-099",
+  "name": "テックウェア",
+  "count": 2
+ },
+ {
+  "id": "TAG-100",
+  "name": "テニス",
+  "count": 2
+ },
+ {
+  "id": "TAG-101",
+  "name": "デニムジャケット",
+  "count": 2
+ },
+ {
+  "id": "TAG-102",
+  "name": "トラックジャケット",
+  "count": 2
+ },
+ {
+  "id": "TAG-103",
+  "name": "トレンチ",
+  "count": 2
+ },
+ {
+  "id": "TAG-104",
+  "name": "ニットベスト",
+  "count": 2
+ },
+ {
+  "id": "TAG-105",
+  "name": "ニットワンピース",
+  "count": 2
+ },
+ {
+  "id": "TAG-106",
+  "name": "ニューヨーク",
+  "count": 2
+ },
+ {
+  "id": "TAG-107",
+  "name": "ネイビー",
+  "count": 2
+ },
+ {
+  "id": "TAG-108",
+  "name": "ネオン",
+  "count": 2
+ },
+ {
+  "id": "TAG-109",
+  "name": "パーカー",
+  "count": 2
+ },
+ {
+  "id": "TAG-110",
+  "name": "パーティー",
+  "count": 2
+ },
+ {
+  "id": "TAG-111",
+  "name": "バギー",
+  "count": 2
+ },
+ {
+  "id": "TAG-112",
+  "name": "バケットハット",
+  "count": 2
+ },
+ {
+  "id": "TAG-113",
+  "name": "バス停",
+  "count": 2
+ },
+ {
+  "id": "TAG-114",
+  "name": "パリ",
+  "count": 2
+ },
+ {
+  "id": "TAG-115",
+  "name": "パン屋",
+  "count": 2
+ },
+ {
+  "id": "TAG-116",
+  "name": "ビーニー",
+  "count": 2
+ },
+ {
+  "id": "TAG-117",
+  "name": "ピンク",
+  "count": 2
+ },
+ {
+  "id": "TAG-118",
+  "name": "ブラウス",
+  "count": 2
+ },
+ {
+  "id": "TAG-119",
+  "name": "ベランダ",
+  "count": 2
+ },
+ {
+  "id": "TAG-120",
+  "name": "ボーダー",
+  "count": 2
+ },
+ {
+  "id": "TAG-121",
+  "name": "ホーム",
+  "count": 2
+ },
+ {
+  "id": "TAG-122",
+  "name": "マーメイドスカート",
+  "count": 2
+ },
+ {
+  "id": "TAG-123",
+  "name": "マフラー",
+  "count": 2
+ },
+ {
+  "id": "TAG-124",
+  "name": "ヨガ",
+  "count": 2
+ },
+ {
+  "id": "TAG-125",
+  "name": "ラーメン屋",
+  "count": 2
+ },
+ {
+  "id": "TAG-126",
+  "name": "ラベンダー",
+  "count": 2
+ },
+ {
+  "id": "TAG-127",
+  "name": "ランニング",
+  "count": 2
+ },
+ {
+  "id": "TAG-128",
+  "name": "リネン",
+  "count": 2
+ },
+ {
+  "id": "TAG-129",
+  "name": "リビング",
+  "count": 2
+ },
+ {
+  "id": "TAG-130",
+  "name": "レイヤード",
+  "count": 2
+ },
+ {
+  "id": "TAG-131",
+  "name": "レース",
+  "count": 2
+ },
+ {
+  "id": "TAG-132",
+  "name": "レギンス",
+  "count": 2
+ },
+ {
+  "id": "TAG-133",
+  "name": "レザーパンツ",
+  "count": 2
+ },
+ {
+  "id": "TAG-134",
+  "name": "レストラン",
+  "count": 2
+ },
+ {
+  "id": "TAG-135",
+  "name": "ロビー",
+  "count": 2
+ },
+ {
+  "id": "TAG-136",
+  "name": "ロングコート",
+  "count": 2
+ },
+ {
+  "id": "TAG-137",
+  "name": "ロングスカート",
+  "count": 2
+ },
+ {
+  "id": "TAG-138",
+  "name": "ロングブーツ",
+  "count": 2
+ },
+ {
+  "id": "TAG-139",
+  "name": "ロングワンピース",
+  "count": 2
+ },
+ {
+  "id": "TAG-140",
+  "name": "ロンドン",
+  "count": 2
+ },
+ {
+  "id": "TAG-141",
+  "name": "雨",
+  "count": 2
+ },
+ {
+  "id": "TAG-142",
+  "name": "雨上がり",
+  "count": 2
+ },
+ {
+  "id": "TAG-143",
+  "name": "沖縄",
+  "count": 2
+ },
+ {
+  "id": "TAG-144",
+  "name": "屋上",
+  "count": 2
+ },
+ {
+  "id": "TAG-145",
+  "name": "屋台",
+  "count": 2
+ },
+ {
+  "id": "TAG-146",
+  "name": "温泉",
+  "count": 2
+ },
+ {
+  "id": "TAG-147",
+  "name": "花畑",
+  "count": 2
+ },
+ {
+  "id": "TAG-148",
+  "name": "海",
+  "count": 2
+ },
+ {
+  "id": "TAG-149",
+  "name": "絵画",
+  "count": 2
+ },
+ {
+  "id": "TAG-150",
+  "name": "街角",
+  "count": 2
+ },
+ {
+  "id": "TAG-151",
+  "name": "街並み",
+  "count": 2
+ },
+ {
+  "id": "TAG-152",
+  "name": "機能的",
+  "count": 2
+ },
+ {
+  "id": "TAG-153",
+  "name": "喫茶店",
+  "count": 2
+ },
+ {
+  "id": "TAG-154",
+  "name": "客室",
+  "count": 2
+ },
+ {
+  "id": "TAG-155",
+  "name": "丘",
+  "count": 2
+ },
+ {
+  "id": "TAG-156",
+  "name": "京都",
+  "count": 2
+ },
+ {
+  "id": "TAG-157",
+  "name": "教室",
+  "count": 2
+ },
+ {
+  "id": "TAG-158",
+  "name": "空港",
+  "count": 2
+ },
+ {
+  "id": "TAG-159",
+  "name": "公園",
+  "count": 2
+ },
+ {
+  "id": "TAG-160",
+  "name": "厚底",
+  "count": 2
+ },
+ {
+  "id": "TAG-161",
+  "name": "腰巻き",
+  "count": 2
+ },
+ {
+  "id": "TAG-162",
+  "name": "砂浜",
+  "count": 2
+ },
+ {
+  "id": "TAG-163",
+  "name": "仕事",
+  "count": 2
+ },
+ {
+  "id": "TAG-164",
+  "name": "実験",
+  "count": 2
+ },
+ {
+  "id": "TAG-165",
+  "name": "車内",
+  "count": 2
+ },
+ {
+  "id": "TAG-166",
+  "name": "秋",
+  "count": 2
+ },
+ {
+  "id": "TAG-167",
+  "name": "重ね着",
+  "count": 2
+ },
+ {
+  "id": "TAG-168",
+  "name": "商店街",
+  "count": 2
+ },
+ {
+  "id": "TAG-169",
+  "name": "小道",
+  "count": 2
+ },
+ {
+  "id": "TAG-170",
+  "name": "畳",
+  "count": 2
+ },
+ {
+  "id": "TAG-171",
+  "name": "寝室",
+  "count": 2
+ },
+ {
+  "id": "TAG-172",
+  "name": "森",
+  "count": 2
+ },
+ {
+  "id": "TAG-173",
+  "name": "図書館",
+  "count": 2
+ },
+ {
+  "id": "TAG-174",
+  "name": "図書室",
+  "count": 2
+ },
+ {
+  "id": "TAG-175",
+  "name": "水色",
+  "count": 2
+ },
+ {
+  "id": "TAG-176",
+  "name": "正装",
+  "count": 2
+ },
+ {
+  "id": "TAG-177",
+  "name": "赤",
+  "count": 2
+ },
+ {
+  "id": "TAG-178",
+  "name": "川",
+  "count": 2
+ },
+ {
+  "id": "TAG-179",
+  "name": "体育館",
+  "count": 2
+ },
+ {
+  "id": "TAG-180",
+  "name": "待合室",
+  "count": 2
+ },
+ {
+  "id": "TAG-181",
+  "name": "地下鉄",
+  "count": 2
+ },
+ {
+  "id": "TAG-182",
+  "name": "着物",
+  "count": 2
+ },
+ {
+  "id": "TAG-183",
+  "name": "町並み",
+  "count": 2
+ },
+ {
+  "id": "TAG-184",
+  "name": "蝶ネクタイ",
+  "count": 2
+ },
+ {
+  "id": "TAG-185",
+  "name": "田んぼ",
+  "count": 2
+ },
+ {
+  "id": "TAG-186",
+  "name": "田舎",
+  "count": 2
+ },
+ {
+  "id": "TAG-187",
+  "name": "電車",
+  "count": 2
+ },
+ {
+  "id": "TAG-188",
+  "name": "土手",
+  "count": 2
+ },
+ {
+  "id": "TAG-189",
+  "name": "日本",
+  "count": 2
+ },
+ {
+  "id": "TAG-190",
+  "name": "買い物",
+  "count": 2
+ },
+ {
+  "id": "TAG-191",
+  "name": "白",
+  "count": 2
+ },
+ {
+  "id": "TAG-192",
+  "name": "白T",
+  "count": 2
+ },
+ {
+  "id": "TAG-193",
+  "name": "白シャツ",
+  "count": 2
+ },
+ {
+  "id": "TAG-194",
+  "name": "白黒",
+  "count": 2
+ },
+ {
+  "id": "TAG-195",
+  "name": "麦わら帽子",
+  "count": 2
+ },
+ {
+  "id": "TAG-196",
+  "name": "繁華街",
+  "count": 2
+ },
+ {
+  "id": "TAG-197",
+  "name": "美術館",
+  "count": 2
+ },
+ {
+  "id": "TAG-198",
+  "name": "病院",
+  "count": 2
+ },
+ {
+  "id": "TAG-199",
+  "name": "放課後",
+  "count": 2
+ },
+ {
+  "id": "TAG-200",
+  "name": "訪問着",
+  "count": 2
+ },
+ {
+  "id": "TAG-201",
+  "name": "本屋",
+  "count": 2
+ },
+ {
+  "id": "TAG-202",
+  "name": "夜景",
+  "count": 2
+ },
+ {
+  "id": "TAG-203",
+  "name": "郵便局",
+  "count": 2
+ },
+ {
+  "id": "TAG-204",
+  "name": "夕焼け",
+  "count": 2
+ },
+ {
+  "id": "TAG-205",
+  "name": "夕日",
+  "count": 2
+ },
+ {
+  "id": "TAG-206",
+  "name": "浴衣",
+  "count": 2
+ },
+ {
+  "id": "TAG-207",
+  "name": "理科室",
+  "count": 2
+ },
+ {
+  "id": "TAG-208",
+  "name": "旅館",
+  "count": 2
+ },
+ {
+  "id": "TAG-209",
+  "name": "旅行",
+  "count": 2
+ },
+ {
+  "id": "TAG-210",
+  "name": "露天風呂",
+  "count": 2
+ },
+ {
+  "id": "TAG-211",
+  "name": "廊下",
+  "count": 2
+ },
+ {
+  "id": "TAG-212",
+  "name": "和装",
+  "count": 2
+ },
+ {
+  "id": "TAG-213",
+  "name": "ALMA",
+  "count": 1
+ },
+ {
+  "id": "TAG-214",
+  "name": "ASTRAL",
+  "count": 1
+ },
+ {
+  "id": "TAG-215",
+  "name": "HIIRO",
+  "count": 1
+ },
+ {
+  "id": "TAG-216",
+  "name": "IBARA",
+  "count": 1
+ },
+ {
+  "id": "TAG-217",
+  "name": "LULU",
+  "count": 1
+ },
+ {
+  "id": "TAG-218",
+  "name": "NOEL",
+  "count": 1
+ },
+ {
+  "id": "TAG-219",
+  "name": "NORTH",
+  "count": 1
+ },
+ {
+  "id": "TAG-220",
+  "name": "SHIORI",
+  "count": 1
+ }
+]

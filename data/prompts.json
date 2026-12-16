@@ -1,0 +1,3186 @@
+[
+ {
+  "id": "PRM-001",
+  "code": "C01",
+  "title": "C01 白パーカー×ワイドデニム",
+  "category": "OUTFIT",
+  "folder": "カジュアル",
+  "prompt": "oversized white cotton hoodie, kangaroo pocket, light blue wide-leg denim jeans, white low-top sneakers, small black crossbody bag, relaxed silhouette, plain solid colors",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "定番の休日コーデ",
+  "image": "images/prompts/c01.jpg",
+  "tags": [
+   "パーカー",
+   "デニム",
+   "スニーカー"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-002",
+   "PRM-003",
+   "PRM-004",
+   "PRM-005"
+  ],
+  "relatedVisuals": [
+   "VIS-019"
+  ],
+  "featured": true,
+  "addedAt": "2026-12-16",
+  "seq": 19
+ },
+ {
+  "id": "PRM-002",
+  "code": "C02",
+  "title": "C02 ボーダーT×カーゴショーツ",
+  "category": "OUTFIT",
+  "folder": "カジュアル",
+  "prompt": "navy and white horizontal striped short-sleeve T-shirt, beige knee-length cargo shorts, brown leather sandals, woven straw tote bag, cotton fabric, casual summer outfit",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "夏の爽やかカジュアル",
+  "image": "images/prompts/c02.jpg",
+  "tags": [
+   "ボーダー",
+   "夏",
+   "サンダル"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-001",
+   "PRM-003",
+   "PRM-004",
+   "PRM-005"
+  ],
+  "relatedVisuals": [
+   "VIS-020"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 20
+ },
+ {
+  "id": "PRM-003",
+  "code": "C03",
+  "title": "C03 チェックシャツ×チノパン",
+  "category": "OUTFIT",
+  "folder": "カジュアル",
+  "prompt": "red and black plaid flannel shirt worn open, plain white crew-neck T-shirt underneath, khaki straight chino pants, brown suede desert boots, canvas backpack",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "秋らしい重ね着",
+  "image": "images/prompts/c03.jpg",
+  "tags": [
+   "チェック",
+   "秋",
+   "重ね着"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-001",
+   "PRM-002",
+   "PRM-004",
+   "PRM-005"
+  ],
+  "relatedVisuals": [
+   "VIS-021"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 21
+ },
+ {
+  "id": "PRM-004",
+  "code": "C04",
+  "title": "C04 黒タートル×グレーワイドパンツ",
+  "category": "OUTFIT",
+  "folder": "カジュアル",
+  "prompt": "fitted black ribbed turtleneck sweater, charcoal gray high-waisted wide-leg trousers, black leather loafers, silver wristwatch, minimal accessories, clean silhouette",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "大人っぽいシンプルコーデ",
+  "image": "images/prompts/c04.jpg",
+  "tags": [
+   "タートルネック",
+   "ワイドパンツ",
+   "ローファー"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-001",
+   "PRM-002",
+   "PRM-003",
+   "PRM-005"
+  ],
+  "relatedVisuals": [
+   "VIS-022"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 22
+ },
+ {
+  "id": "PRM-005",
+  "code": "C05",
+  "title": "C05 デニムジャケット×花柄スカート",
+  "category": "OUTFIT",
+  "folder": "カジュアル",
+  "prompt": "light blue cropped denim jacket, white camisole top, navy midi skirt with small white floral print, white canvas sneakers, small round shoulder bag",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "春の定番ミックス",
+  "image": "images/prompts/c05.jpg",
+  "tags": [
+   "デニムジャケット",
+   "花柄",
+   "春"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-001",
+   "PRM-002",
+   "PRM-003",
+   "PRM-004"
+  ],
+  "relatedVisuals": [
+   "VIS-023"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 23
+ },
+ {
+  "id": "PRM-006",
+  "code": "C06",
+  "title": "C06 グラフィックT×バギージーンズ",
+  "category": "OUTFIT",
+  "folder": "ストリート",
+  "prompt": "oversized black graphic T-shirt with abstract white print, baggy faded blue jeans, chunky white sneakers, black baseball cap, silver chain necklace, loose silhouette",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "王道ストリート",
+  "image": "images/prompts/c06.jpg",
+  "tags": [
+   "グラフィックT",
+   "バギー",
+   "キャップ"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-007",
+   "PRM-008",
+   "PRM-009",
+   "PRM-010"
+  ],
+  "relatedVisuals": [
+   "VIS-024"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 24
+ },
+ {
+  "id": "PRM-007",
+  "code": "C07",
+  "title": "C07 ユーティリティベスト×カーゴパンツ",
+  "category": "OUTFIT",
+  "folder": "ストリート",
+  "prompt": "olive green utility vest with multiple pockets, black long-sleeve T-shirt, dark gray wide cargo pants, black hiking sneakers, black bucket hat, nylon fabric",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "ポケット多めの実用系",
+  "image": "images/prompts/c07.jpg",
+  "tags": [
+   "ベスト",
+   "カーゴパンツ",
+   "バケットハット"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-006",
+   "PRM-008",
+   "PRM-009",
+   "PRM-010"
+  ],
+  "relatedVisuals": [
+   "VIS-025"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 25
+ },
+ {
+  "id": "PRM-008",
+  "code": "C08",
+  "title": "C08 スケータースタイル",
+  "category": "OUTFIT",
+  "folder": "ストリート",
+  "prompt": "plain white oversized T-shirt, loose black skate pants, red plaid flannel shirt tied around waist, black and white skate shoes, black beanie, canvas belt",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "フランネル腰巻きがポイント",
+  "image": "images/prompts/c08.jpg",
+  "tags": [
+   "スケーター",
+   "腰巻き",
+   "ビーニー"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-006",
+   "PRM-007",
+   "PRM-009",
+   "PRM-010"
+  ],
+  "relatedVisuals": [
+   "VIS-026"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 26
+ },
+ {
+  "id": "PRM-009",
+  "code": "C09",
+  "title": "C09 Y2Kカジュアル",
+  "category": "OUTFIT",
+  "folder": "ストリート",
+  "prompt": "pink cropped baby T-shirt, low-rise light blue baggy cargo jeans, white platform sneakers, small silver shoulder bag, colorful beaded bracelet, denim and cotton fabrics",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "2000年代っぽい組み合わせ",
+  "image": "images/prompts/c09.jpg",
+  "tags": [
+   "Y2K",
+   "クロップド",
+   "厚底"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-006",
+   "PRM-007",
+   "PRM-008",
+   "PRM-010"
+  ],
+  "relatedVisuals": [
+   "VIS-027"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 27
+ },
+ {
+  "id": "PRM-010",
+  "code": "C10",
+  "title": "C10 ブラックテックウェア",
+  "category": "OUTFIT",
+  "folder": "ストリート",
+  "prompt": "black hooded technical jacket with zipper pockets, black tapered cargo pants with adjustable straps, black trail running shoes, waterproof nylon fabric, matte finish, futuristic but practical streetwear",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "機能性重視の黒コーデ",
+  "image": "images/prompts/c10.jpg",
+  "tags": [
+   "テックウェア",
+   "黒",
+   "機能的"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-006",
+   "PRM-007",
+   "PRM-008",
+   "PRM-009"
+  ],
+  "relatedVisuals": [
+   "VIS-028"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 28
+ },
+ {
+  "id": "PRM-011",
+  "code": "C11",
+  "title": "C11 レースブラウス×ピンクスカート",
+  "category": "OUTFIT",
+  "folder": "ガーリー",
+  "prompt": "white lace blouse with puff sleeves and ribbon collar, pastel pink high-waisted flared midi skirt, white Mary Jane shoes, small pearl earrings, cream handbag",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "甘い王道ガーリー",
+  "image": "images/prompts/c11.jpg",
+  "tags": [
+   "レース",
+   "ピンク",
+   "リボン"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-012",
+   "PRM-013",
+   "PRM-014",
+   "PRM-015"
+  ],
+  "relatedVisuals": [
+   "VIS-029"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 29
+ },
+ {
+  "id": "PRM-012",
+  "code": "C12",
+  "title": "C12 水色リボンワンピース",
+  "category": "OUTFIT",
+  "folder": "ガーリー",
+  "prompt": "light blue knee-length dress with white collar, large white ribbon at the waist, puff sleeves, white ankle socks, light brown Mary Jane shoes, cotton fabric",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "爽やかで可愛い一着",
+  "image": "images/prompts/c12.jpg",
+  "tags": [
+   "ワンピース",
+   "水色",
+   "リボン"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-011",
+   "PRM-013",
+   "PRM-014",
+   "PRM-015"
+  ],
+  "relatedVisuals": [
+   "VIS-030"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 30
+ },
+ {
+  "id": "PRM-013",
+  "code": "C13",
+  "title": "C13 花柄キャミワンピ×カーディガン",
+  "category": "OUTFIT",
+  "folder": "ガーリー",
+  "prompt": "white floral camisole midi dress with small pink flowers, cropped cream knit cardigan, beige strappy sandals, woven basket bag, soft chiffon fabric",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "夏のデートコーデ",
+  "image": "images/prompts/c13.jpg",
+  "tags": [
+   "花柄",
+   "キャミワンピ",
+   "夏"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-011",
+   "PRM-012",
+   "PRM-014",
+   "PRM-015"
+  ],
+  "relatedVisuals": [
+   "VIS-031"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 31
+ },
+ {
+  "id": "PRM-014",
+  "code": "C14",
+  "title": "C14 チェックプリーツ×白ニット",
+  "category": "OUTFIT",
+  "folder": "ガーリー",
+  "prompt": "fluffy white cropped knit sweater, red and beige plaid pleated mini skirt, white knee-high socks, brown loafers, small red ribbon hair accessory",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "制服風ではない私服ガーリー",
+  "image": "images/prompts/c14.jpg",
+  "tags": [
+   "プリーツスカート",
+   "チェック",
+   "ニット"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-011",
+   "PRM-012",
+   "PRM-013",
+   "PRM-015"
+  ],
+  "relatedVisuals": [
+   "VIS-032"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 32
+ },
+ {
+  "id": "PRM-015",
+  "code": "C15",
+  "title": "C15 サスペンダースカート",
+  "category": "OUTFIT",
+  "folder": "ガーリー",
+  "prompt": "cream blouse with frilled collar and long sleeves, brown corduroy suspender skirt, brown ankle boots, small vintage-style leather satchel, warm autumn colors",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "レトロ可愛い組み合わせ",
+  "image": "images/prompts/c15.jpg",
+  "tags": [
+   "サスペンダー",
+   "コーデュロイ",
+   "レトロ"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-011",
+   "PRM-012",
+   "PRM-013",
+   "PRM-014"
+  ],
+  "relatedVisuals": [
+   "VIS-033"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 33
+ },
+ {
+  "id": "PRM-016",
+  "code": "C16",
+  "title": "C16 サテンブラウス×マーメイドスカート",
+  "category": "OUTFIT",
+  "folder": "フェミニン",
+  "prompt": "ivory satin blouse with draped neckline, dusty rose mermaid midi skirt, nude pointed-toe pumps, gold hoop earrings, small beige clutch bag",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "上品で女性らしい",
+  "image": "images/prompts/c16.jpg",
+  "tags": [
+   "サテン",
+   "マーメイドスカート",
+   "パンプス"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-017",
+   "PRM-018",
+   "PRM-019"
+  ],
+  "relatedVisuals": [
+   "VIS-034"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 34
+ },
+ {
+  "id": "PRM-017",
+  "code": "C17",
+  "title": "C17 ニットワンピース×ロングブーツ",
+  "category": "OUTFIT",
+  "folder": "フェミニン",
+  "prompt": "camel ribbed knit midi dress with long sleeves and fitted waist, dark brown knee-high leather boots, thin brown belt, gold pendant necklace",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "冬のフェミニンコーデ",
+  "image": "images/prompts/c17.jpg",
+  "tags": [
+   "ニットワンピース",
+   "ロングブーツ",
+   "冬"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-016",
+   "PRM-018",
+   "PRM-019"
+  ],
+  "relatedVisuals": [
+   "VIS-035"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 35
+ },
+ {
+  "id": "PRM-018",
+  "code": "C18",
+  "title": "C18 トレンチ風ワンピース",
+  "category": "OUTFIT",
+  "folder": "フェミニン",
+  "prompt": "beige trench-style shirt dress with waist belt, double-breasted buttons, rolled sleeves, brown heeled ankle boots, structured tan handbag",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "きれいめ春コーデ",
+  "image": "images/prompts/c18.jpg",
+  "tags": [
+   "トレンチ",
+   "シャツワンピース",
+   "春"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-016",
+   "PRM-017",
+   "PRM-019"
+  ],
+  "relatedVisuals": [
+   "VIS-036"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 36
+ },
+ {
+  "id": "PRM-019",
+  "code": "C19",
+  "title": "C19 シフォンロングワンピース",
+  "category": "OUTFIT",
+  "folder": "フェミニン",
+  "prompt": "soft lavender chiffon maxi dress with flowing layered skirt, sheer long sleeves, silver strappy heels, small silver clutch, delicate floral embroidery near the hem",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "揺れる素材が主役",
+  "image": "images/prompts/c19.jpg",
+  "tags": [
+   "シフォン",
+   "ロングワンピース",
+   "ラベンダー"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-016",
+   "PRM-017",
+   "PRM-018"
+  ],
+  "relatedVisuals": [
+   "VIS-037"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 37
+ },
+ {
+  "id": "PRM-020",
+  "code": "C20",
+  "title": "C20 クロップドカーディガン×デニム",
+  "category": "OUTFIT",
+  "folder": "韓国系",
+  "prompt": "pastel yellow cropped knit cardigan, white ribbed tank top, high-waisted straight blue jeans, white sneakers, small white shoulder bag, clean minimal styling",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "韓国カジュアル定番",
+  "image": "images/prompts/c20.jpg",
+  "tags": [
+   "カーディガン",
+   "デニム",
+   "パステル"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-021",
+   "PRM-022",
+   "PRM-023"
+  ],
+  "relatedVisuals": [
+   "VIS-038"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 38
+ },
+ {
+  "id": "PRM-021",
+  "code": "C21",
+  "title": "C21 ブレザー×プリーツミニ",
+  "category": "OUTFIT",
+  "folder": "韓国系",
+  "prompt": "oversized beige blazer, white cropped T-shirt, black pleated mini skirt, white crew socks, black loafers, black mini shoulder bag",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "きれいめ韓国コーデ",
+  "image": "images/prompts/c21.jpg",
+  "tags": [
+   "ブレザー",
+   "プリーツスカート",
+   "ローファー"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-020",
+   "PRM-022",
+   "PRM-023"
+  ],
+  "relatedVisuals": [
+   "VIS-039"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 39
+ },
+ {
+  "id": "PRM-022",
+  "code": "C22",
+  "title": "C22 パステルニット×Aラインスカート",
+  "category": "OUTFIT",
+  "folder": "韓国系",
+  "prompt": "mint green oversized knit sweater, cream A-line midi skirt, white ballet flats, pearl hair clip, small quilted white handbag",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "柔らかい色合わせ",
+  "image": "images/prompts/c22.jpg",
+  "tags": [
+   "パステル",
+   "ニット",
+   "Aライン"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-020",
+   "PRM-021",
+   "PRM-023"
+  ],
+  "relatedVisuals": [
+   "VIS-040"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 40
+ },
+ {
+  "id": "PRM-023",
+  "code": "C23",
+  "title": "C23 スウェットベスト重ね着",
+  "category": "OUTFIT",
+  "folder": "韓国系",
+  "prompt": "white oversized button-up shirt, gray sleeveless sweatshirt vest, black wide-leg trousers, white chunky sneakers, black baseball cap, relaxed Korean street style",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "レイヤードが主役",
+  "image": "images/prompts/c23.jpg",
+  "tags": [
+   "レイヤード",
+   "ベスト",
+   "シャツ"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-020",
+   "PRM-021",
+   "PRM-022"
+  ],
+  "relatedVisuals": [
+   "VIS-041"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 41
+ },
+ {
+  "id": "PRM-024",
+  "code": "C24",
+  "title": "C24 黒ロングコート",
+  "category": "OUTFIT",
+  "folder": "モード",
+  "prompt": "long black wool coat with sharp lapels, black turtleneck sweater, black wide-leg tailored trousers, black leather Chelsea boots, silver ring accessories",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "シンプルで強いシルエット",
+  "image": "images/prompts/c24.jpg",
+  "tags": [
+   "ロングコート",
+   "黒",
+   "チェルシーブーツ"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-025",
+   "PRM-026",
+   "PRM-027"
+  ],
+  "relatedVisuals": [
+   "VIS-042"
+  ],
+  "featured": true,
+  "addedAt": "2026-12-16",
+  "seq": 42
+ },
+ {
+  "id": "PRM-025",
+  "code": "C25",
+  "title": "C25 白シャツ×レザーパンツ",
+  "category": "OUTFIT",
+  "folder": "モード",
+  "prompt": "oversized white cotton shirt with rolled sleeves, black faux leather straight pants, black pointed-toe ankle boots, wide black belt with silver buckle",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "白黒のコントラスト",
+  "image": "images/prompts/c25.jpg",
+  "tags": [
+   "白シャツ",
+   "レザーパンツ",
+   "白黒"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-024",
+   "PRM-026",
+   "PRM-027"
+  ],
+  "relatedVisuals": [
+   "VIS-043"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 43
+ },
+ {
+  "id": "PRM-026",
+  "code": "C26",
+  "title": "C26 アシンメトリーニット",
+  "category": "OUTFIT",
+  "folder": "モード",
+  "prompt": "charcoal gray asymmetric knit top with one long sleeve, black pleated maxi skirt, black platform loafers, silver geometric earrings, matte fabrics",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "形で見せるモード系",
+  "image": "images/prompts/c26.jpg",
+  "tags": [
+   "アシンメトリー",
+   "ニット",
+   "ロングスカート"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-024",
+   "PRM-025",
+   "PRM-027"
+  ],
+  "relatedVisuals": [
+   "VIS-044"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 44
+ },
+ {
+  "id": "PRM-027",
+  "code": "C27",
+  "title": "C27 グレーチェックセットアップ",
+  "category": "OUTFIT",
+  "folder": "モード",
+  "prompt": "gray plaid oversized blazer, matching gray plaid wide-leg trousers, plain black fitted T-shirt, black leather loafers, black structured tote bag",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "都会的なスーツコーデ",
+  "image": "images/prompts/c27.jpg",
+  "tags": [
+   "セットアップ",
+   "チェック",
+   "スーツ"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-024",
+   "PRM-025",
+   "PRM-026"
+  ],
+  "relatedVisuals": [
+   "VIS-045"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 45
+ },
+ {
+  "id": "PRM-028",
+  "code": "C28",
+  "title": "C28 リネンシャツ×ワイドパンツ",
+  "category": "OUTFIT",
+  "folder": "ナチュラル",
+  "prompt": "natural beige linen shirt with rolled sleeves, off-white wide-leg linen pants, brown leather sandals, woven straw tote bag, relaxed breathable silhouette",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "自然素材の夏コーデ",
+  "image": "images/prompts/c28.jpg",
+  "tags": [
+   "リネン",
+   "夏",
+   "サンダル"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-029",
+   "PRM-030",
+   "PRM-031"
+  ],
+  "relatedVisuals": [
+   "VIS-046"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 46
+ },
+ {
+  "id": "PRM-029",
+  "code": "C29",
+  "title": "C29 ベージュニット×コットンスカート",
+  "category": "OUTFIT",
+  "folder": "ナチュラル",
+  "prompt": "soft beige loose knit sweater, cream cotton gathered midi skirt, brown flat shoes, small wooden bead necklace, canvas shoulder bag",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "優しいナチュラル系",
+  "image": "images/prompts/c29.jpg",
+  "tags": [
+   "ベージュ",
+   "ニット",
+   "コットン"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-028",
+   "PRM-030",
+   "PRM-031"
+  ],
+  "relatedVisuals": [
+   "VIS-047"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 47
+ },
+ {
+  "id": "PRM-030",
+  "code": "C30",
+  "title": "C30 白T×ベージュチノ",
+  "category": "OUTFIT",
+  "folder": "ナチュラル",
+  "prompt": "plain white crew-neck cotton T-shirt, beige straight chino pants, white minimal sneakers, brown leather belt, navy canvas tote bag",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "一番使いやすい基本形",
+  "image": "images/prompts/c30.jpg",
+  "tags": [
+   "白T",
+   "チノパン",
+   "シンプル"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-028",
+   "PRM-029",
+   "PRM-031"
+  ],
+  "relatedVisuals": [
+   "VIS-048"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 48
+ },
+ {
+  "id": "PRM-031",
+  "code": "C31",
+  "title": "C31 生成りワンピース×麦わら帽子",
+  "category": "OUTFIT",
+  "folder": "ナチュラル",
+  "prompt": "off-white cotton maxi dress with short puff sleeves, square neckline, straw sun hat with brown ribbon, brown leather sandals, woven basket bag",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "田舎の夏みたいな雰囲気",
+  "image": "images/prompts/c31.jpg",
+  "tags": [
+   "ワンピース",
+   "麦わら帽子",
+   "夏"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-028",
+   "PRM-029",
+   "PRM-030"
+  ],
+  "relatedVisuals": [
+   "VIS-049"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 49
+ },
+ {
+  "id": "PRM-032",
+  "code": "C32",
+  "title": "C32 トラックジャケットセット",
+  "category": "OUTFIT",
+  "folder": "スポーティー",
+  "prompt": "navy track jacket with white side stripes, matching navy track pants, white running shoes, black sports cap, zip-up front, athletic polyester fabric",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "ジャージ上下コーデ",
+  "image": "images/prompts/c32.jpg",
+  "tags": [
+   "ジャージ",
+   "トラックジャケット",
+   "スポーツ"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-033",
+   "PRM-034",
+   "PRM-035"
+  ],
+  "relatedVisuals": [
+   "VIS-050"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 50
+ },
+ {
+  "id": "PRM-033",
+  "code": "C33",
+  "title": "C33 テニスウェア",
+  "category": "OUTFIT",
+  "folder": "スポーティー",
+  "prompt": "white sleeveless tennis top with navy trim, white pleated tennis skirt, white tennis shoes, white visor cap, small navy wristband",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "白基調の爽やかスポーツ",
+  "image": "images/prompts/c33.jpg",
+  "tags": [
+   "テニス",
+   "白",
+   "プリーツスカート"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-032",
+   "PRM-034",
+   "PRM-035"
+  ],
+  "relatedVisuals": [
+   "VIS-051"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 51
+ },
+ {
+  "id": "PRM-034",
+  "code": "C34",
+  "title": "C34 ヨガ・ジムウェア",
+  "category": "OUTFIT",
+  "folder": "スポーティー",
+  "prompt": "sage green zip-up athletic hoodie, black high-waisted leggings, gray training shoes, black gym duffel bag, stretchy matte fabric",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "動きやすいフィットネス服",
+  "image": "images/prompts/c34.jpg",
+  "tags": [
+   "ヨガ",
+   "ジム",
+   "レギンス"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-032",
+   "PRM-033",
+   "PRM-035"
+  ],
+  "relatedVisuals": [
+   "VIS-052"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 52
+ },
+ {
+  "id": "PRM-035",
+  "code": "C35",
+  "title": "C35 ランニングウェア",
+  "category": "OUTFIT",
+  "folder": "スポーティー",
+  "prompt": "bright blue lightweight windbreaker jacket, black running shorts over black compression leggings, neon-accent running shoes, reflective stripes, sporty silhouette",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "軽いウィンドブレーカー中心",
+  "image": "images/prompts/c35.jpg",
+  "tags": [
+   "ランニング",
+   "ウィンドブレーカー",
+   "スポーツ"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-032",
+   "PRM-033",
+   "PRM-034"
+  ],
+  "relatedVisuals": [
+   "VIS-053"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 53
+ },
+ {
+  "id": "PRM-036",
+  "code": "C36",
+  "title": "C36 紺ブレザー制服",
+  "category": "OUTFIT",
+  "folder": "学生服",
+  "prompt": "navy school blazer with gold buttons, white button-up shirt, red ribbon tie, navy and red plaid pleated skirt, navy knee-high socks, brown loafers, school bag",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "リボン付きの定番",
+  "image": "images/prompts/c36.jpg",
+  "tags": [
+   "制服",
+   "ブレザー",
+   "リボン"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-037",
+   "PRM-038",
+   "PRM-039"
+  ],
+  "relatedVisuals": [
+   "VIS-054"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 54
+ },
+ {
+  "id": "PRM-037",
+  "code": "C37",
+  "title": "C37 夏セーラー服",
+  "category": "OUTFIT",
+  "folder": "学生服",
+  "prompt": "white sailor school uniform top with navy collar and red neckerchief, navy pleated skirt, white ankle socks, black loafers, navy school bag",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "白と紺の夏制服",
+  "image": "images/prompts/c37.jpg",
+  "tags": [
+   "制服",
+   "セーラー服",
+   "夏"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-036",
+   "PRM-038",
+   "PRM-039"
+  ],
+  "relatedVisuals": [
+   "VIS-055"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 55
+ },
+ {
+  "id": "PRM-038",
+  "code": "C38",
+  "title": "C38 ニットベスト制服",
+  "category": "OUTFIT",
+  "folder": "学生服",
+  "prompt": "white school shirt, gray V-neck knit vest, navy striped necktie, gray straight school trousers, black leather shoes, black school backpack",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "シャツとスラックスの組み合わせ",
+  "image": "images/prompts/c38.jpg",
+  "tags": [
+   "制服",
+   "ニットベスト",
+   "ネクタイ"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-036",
+   "PRM-037",
+   "PRM-039"
+  ],
+  "relatedVisuals": [
+   "VIS-056"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 56
+ },
+ {
+  "id": "PRM-039",
+  "code": "C39",
+  "title": "C39 カーディガン制服",
+  "category": "OUTFIT",
+  "folder": "学生服",
+  "prompt": "cream oversized school cardigan, white shirt, light blue ribbon tie, gray plaid pleated skirt, white loose socks, brown loafers",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "冬のゆるい制服コーデ",
+  "image": "images/prompts/c39.jpg",
+  "tags": [
+   "制服",
+   "カーディガン",
+   "冬"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-036",
+   "PRM-037",
+   "PRM-038"
+  ],
+  "relatedVisuals": [
+   "VIS-057"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 57
+ },
+ {
+  "id": "PRM-040",
+  "code": "C40",
+  "title": "C40 白ブラウス×黒タイトスカート",
+  "category": "OUTFIT",
+  "folder": "オフィス",
+  "prompt": "white button-up blouse with soft collar, black knee-length pencil skirt, black pointed-toe pumps, small black handbag, pearl stud earrings",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "きちんと感のある定番",
+  "image": "images/prompts/c40.jpg",
+  "tags": [
+   "ブラウス",
+   "タイトスカート",
+   "パンプス"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-041",
+   "PRM-042",
+   "PRM-043"
+  ],
+  "relatedVisuals": [
+   "VIS-058"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 58
+ },
+ {
+  "id": "PRM-041",
+  "code": "C41",
+  "title": "C41 ネイビースーツ",
+  "category": "OUTFIT",
+  "folder": "オフィス",
+  "prompt": "navy tailored suit jacket, white dress shirt, navy straight suit trousers, black leather dress shoes, dark blue necktie, structured black briefcase",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "フォーマル寄りの仕事服",
+  "image": "images/prompts/c41.jpg",
+  "tags": [
+   "スーツ",
+   "ネイビー",
+   "ネクタイ"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-040",
+   "PRM-042",
+   "PRM-043"
+  ],
+  "relatedVisuals": [
+   "VIS-059"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 59
+ },
+ {
+  "id": "PRM-042",
+  "code": "C42",
+  "title": "C42 ベージュジャケット×ワイドパンツ",
+  "category": "OUTFIT",
+  "folder": "オフィス",
+  "prompt": "light beige single-button blazer, ivory knit top, cream wide-leg trousers, beige loafers, brown leather tote bag, minimal gold jewelry",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "柔らかいオフィスコーデ",
+  "image": "images/prompts/c42.jpg",
+  "tags": [
+   "ジャケット",
+   "ワイドパンツ",
+   "ベージュ"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-040",
+   "PRM-041",
+   "PRM-043"
+  ],
+  "relatedVisuals": [
+   "VIS-060"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 60
+ },
+ {
+  "id": "PRM-043",
+  "code": "C43",
+  "title": "C43 ストライプシャツ×黒スラックス",
+  "category": "OUTFIT",
+  "folder": "オフィス",
+  "prompt": "light blue and white vertical striped shirt, black tapered slacks, black belt, black leather loafers, silver wristwatch, sleeves neatly rolled to the elbows",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "清潔感のある仕事服",
+  "image": "images/prompts/c43.jpg",
+  "tags": [
+   "ストライプシャツ",
+   "スラックス",
+   "オフィス"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-040",
+   "PRM-041",
+   "PRM-042"
+  ],
+  "relatedVisuals": [
+   "VIS-061"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 61
+ },
+ {
+  "id": "PRM-044",
+  "code": "C44",
+  "title": "C44 黒ロングドレス",
+  "category": "OUTFIT",
+  "folder": "フォーマル",
+  "prompt": "elegant black floor-length evening dress, fitted bodice, flowing chiffon skirt, thin shoulder straps, black strappy heels, silver clutch bag, diamond-style earrings",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "大人のフォーマルドレス",
+  "image": "images/prompts/c44.jpg",
+  "tags": [
+   "ドレス",
+   "黒",
+   "イブニング"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-045",
+   "PRM-046",
+   "PRM-047"
+  ],
+  "relatedVisuals": [
+   "VIS-062"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 62
+ },
+ {
+  "id": "PRM-045",
+  "code": "C45",
+  "title": "C45 赤カクテルドレス",
+  "category": "OUTFIT",
+  "folder": "フォーマル",
+  "prompt": "deep red knee-length cocktail dress, sweetheart neckline, fitted waist, flared satin skirt, gold strappy heels, small gold clutch bag",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "パーティー向けの華やかさ",
+  "image": "images/prompts/c45.jpg",
+  "tags": [
+   "ドレス",
+   "赤",
+   "パーティー"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-044",
+   "PRM-046",
+   "PRM-047"
+  ],
+  "relatedVisuals": [
+   "VIS-063"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 63
+ },
+ {
+  "id": "PRM-046",
+  "code": "C46",
+  "title": "C46 黒タキシード",
+  "category": "OUTFIT",
+  "folder": "フォーマル",
+  "prompt": "black tuxedo jacket with satin lapels, white dress shirt, black bow tie, black tailored trousers, black patent leather dress shoes, white pocket square",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "正装の基本形",
+  "image": "images/prompts/c46.jpg",
+  "tags": [
+   "タキシード",
+   "正装",
+   "蝶ネクタイ"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-044",
+   "PRM-045",
+   "PRM-047"
+  ],
+  "relatedVisuals": [
+   "VIS-064"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 64
+ },
+ {
+  "id": "PRM-047",
+  "code": "C47",
+  "title": "C47 シャンパンゴールドドレス",
+  "category": "OUTFIT",
+  "folder": "フォーマル",
+  "prompt": "champagne gold satin midi dress, draped cowl neckline, thigh-high side slit, gold heeled sandals, pearl earrings, small ivory clutch bag",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "光沢のあるパーティードレス",
+  "image": "images/prompts/c47.jpg",
+  "tags": [
+   "ドレス",
+   "ゴールド",
+   "サテン"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-044",
+   "PRM-045",
+   "PRM-046"
+  ],
+  "relatedVisuals": [
+   "VIS-065"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 65
+ },
+ {
+  "id": "PRM-048",
+  "code": "C48",
+  "title": "C48 桜柄の浴衣",
+  "category": "OUTFIT",
+  "folder": "和服・季節",
+  "prompt": "white cotton yukata with pink cherry blossom pattern, deep pink obi sash tied in a large bow, wooden geta sandals, small drawstring kinchaku bag, traditional Japanese summer clothing",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "夏祭りの定番",
+  "image": "images/prompts/c48.jpg",
+  "tags": [
+   "浴衣",
+   "桜",
+   "夏祭り"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-049",
+   "PRM-050"
+  ],
+  "relatedVisuals": [
+   "VIS-066"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 66
+ },
+ {
+  "id": "PRM-049",
+  "code": "C49",
+  "title": "C49 訪問着",
+  "category": "OUTFIT",
+  "folder": "和服・季節",
+  "prompt": "pale blue formal kimono with delicate white floral patterns, gold and silver obi sash, white tabi socks, formal zori sandals, small embroidered handbag",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "上品な和装",
+  "image": "images/prompts/c49.jpg",
+  "tags": [
+   "着物",
+   "訪問着",
+   "和装"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-048",
+   "PRM-050"
+  ],
+  "relatedVisuals": [
+   "VIS-067"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 67
+ },
+ {
+  "id": "PRM-050",
+  "code": "C50",
+  "title": "C50 冬ダウンコートコーデ",
+  "category": "OUTFIT",
+  "folder": "和服・季節",
+  "prompt": "long black padded down coat with hood, red knit scarf, black knit gloves, dark blue skinny jeans, brown winter boots with fur trim, warm winter outfit",
+  "negative": "background, scenery, indoor, outdoor, extra clothes, mismatched shoes, deformed clothing, blurry fabric, low quality, watermark, text, logo",
+  "description": "防寒重視の冬服",
+  "image": "images/prompts/c50.jpg",
+  "tags": [
+   "ダウンコート",
+   "冬",
+   "マフラー"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-048",
+   "PRM-049"
+  ],
+  "relatedVisuals": [
+   "VIS-068"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 68
+ },
+ {
+  "id": "PRM-051",
+  "code": "B01",
+  "title": "B01 朝の寝室",
+  "category": "BACKGROUND",
+  "folder": "家の中",
+  "prompt": "cozy bedroom in the morning, unmade bed with white bedding, wooden desk and chair, bookshelf, houseplant by the window, soft sunlight through sheer curtains, warm natural colors, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "日差しが入る日常の部屋",
+  "image": "images/prompts/b01.jpg",
+  "tags": [
+   "寝室",
+   "朝",
+   "室内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-052",
+   "PRM-053",
+   "PRM-054",
+   "PRM-055"
+  ],
+  "relatedVisuals": [
+   "VIS-069"
+  ],
+  "featured": true,
+  "addedAt": "2026-12-16",
+  "seq": 69
+ },
+ {
+  "id": "PRM-052",
+  "code": "B02",
+  "title": "B02 夜のリビング",
+  "category": "BACKGROUND",
+  "folder": "家の中",
+  "prompt": "comfortable living room at night, gray fabric sofa, wooden coffee table, television on a low cabinet, floor lamp with warm light, rug and cushions, dark blue evening window, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "ランプ明かりのくつろぎ空間",
+  "image": "images/prompts/b02.jpg",
+  "tags": [
+   "リビング",
+   "夜",
+   "室内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-051",
+   "PRM-053",
+   "PRM-054",
+   "PRM-055"
+  ],
+  "relatedVisuals": [
+   "VIS-070"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 70
+ },
+ {
+  "id": "PRM-053",
+  "code": "B03",
+  "title": "B03 明るいキッチン",
+  "category": "BACKGROUND",
+  "folder": "家の中",
+  "prompt": "bright modern kitchen, white cabinets, wooden countertop, stainless steel sink, refrigerator, small dining table with two chairs, morning sunlight, potted herbs on the windowsill, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "朝食前の清潔な台所",
+  "image": "images/prompts/b03.jpg",
+  "tags": [
+   "キッチン",
+   "朝",
+   "室内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-051",
+   "PRM-052",
+   "PRM-054",
+   "PRM-055"
+  ],
+  "relatedVisuals": [
+   "VIS-071"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 71
+ },
+ {
+  "id": "PRM-054",
+  "code": "B04",
+  "title": "B04 和室",
+  "category": "BACKGROUND",
+  "folder": "家の中",
+  "prompt": "traditional Japanese tatami room, low wooden table, floor cushions, tokonoma alcove with hanging scroll, shoji screens, soft afternoon light, garden visible through open sliding doors, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "畳と障子の静かな部屋",
+  "image": "images/prompts/b04.jpg",
+  "tags": [
+   "和室",
+   "畳",
+   "日本"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-051",
+   "PRM-052",
+   "PRM-053",
+   "PRM-055"
+  ],
+  "relatedVisuals": [
+   "VIS-072"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 72
+ },
+ {
+  "id": "PRM-055",
+  "code": "B05",
+  "title": "B05 雨の日のベランダ",
+  "category": "BACKGROUND",
+  "folder": "家の中",
+  "prompt": "small apartment balcony on a rainy day, laundry hanging under the roof, potted plants, wet railing, gray city view in the background, soft diffused light, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "洗濯物と雨音の日常",
+  "image": "images/prompts/b05.jpg",
+  "tags": [
+   "ベランダ",
+   "雨",
+   "日常"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-051",
+   "PRM-052",
+   "PRM-053",
+   "PRM-054"
+  ],
+  "relatedVisuals": [
+   "VIS-073"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 73
+ },
+ {
+  "id": "PRM-056",
+  "code": "B06",
+  "title": "B06 おしゃれカフェ",
+  "category": "BACKGROUND",
+  "folder": "カフェ・飲食店",
+  "prompt": "stylish cafe interior, wooden tables and chairs, white walls, pendant lights, counter with espresso machine, large windows, green plants, warm afternoon sunlight, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "木と白の明るい店内",
+  "image": "images/prompts/b06.jpg",
+  "tags": [
+   "カフェ",
+   "昼",
+   "店内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-057",
+   "PRM-058",
+   "PRM-059",
+   "PRM-060"
+  ],
+  "relatedVisuals": [
+   "VIS-074"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 74
+ },
+ {
+  "id": "PRM-057",
+  "code": "B07",
+  "title": "B07 レトロ喫茶店",
+  "category": "BACKGROUND",
+  "folder": "カフェ・飲食店",
+  "prompt": "retro Japanese kissaten coffee shop, dark wood furniture, red velvet chairs, stained glass lamps, old menu board, brick walls, warm dim lighting, nostalgic atmosphere, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "昭和っぽい落ち着いた空間",
+  "image": "images/prompts/b07.jpg",
+  "tags": [
+   "喫茶店",
+   "レトロ",
+   "店内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-056",
+   "PRM-058",
+   "PRM-059",
+   "PRM-060"
+  ],
+  "relatedVisuals": [
+   "VIS-075"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 75
+ },
+ {
+  "id": "PRM-058",
+  "code": "B08",
+  "title": "B08 ファミリーレストラン",
+  "category": "BACKGROUND",
+  "folder": "カフェ・飲食店",
+  "prompt": "family restaurant interior, booth seats with green cushions, light wood tables, drink bar counter, large windows, bright ceiling lights, clean casual atmosphere, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "日常的な明るい店内",
+  "image": "images/prompts/b08.jpg",
+  "tags": [
+   "レストラン",
+   "店内",
+   "日常"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-056",
+   "PRM-057",
+   "PRM-059",
+   "PRM-060"
+  ],
+  "relatedVisuals": [
+   "VIS-076"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 76
+ },
+ {
+  "id": "PRM-059",
+  "code": "B09",
+  "title": "B09 パン屋",
+  "category": "BACKGROUND",
+  "folder": "カフェ・飲食店",
+  "prompt": "small bakery interior, wooden shelves filled with bread and pastries, glass display counter, chalkboard menu, warm morning light, cream and brown color palette, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "焼きたてパンが並ぶ店",
+  "image": "images/prompts/b09.jpg",
+  "tags": [
+   "パン屋",
+   "朝",
+   "店内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-056",
+   "PRM-057",
+   "PRM-058",
+   "PRM-060"
+  ],
+  "relatedVisuals": [
+   "VIS-077"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 77
+ },
+ {
+  "id": "PRM-060",
+  "code": "B10",
+  "title": "B10 ラーメン屋",
+  "category": "BACKGROUND",
+  "folder": "カフェ・飲食店",
+  "prompt": "small ramen restaurant interior, long wooden counter with round stools, steam rising from the kitchen, red paper lanterns, menu tickets on the wall, warm evening lighting, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "カウンター中心の店内",
+  "image": "images/prompts/b10.jpg",
+  "tags": [
+   "ラーメン屋",
+   "夜",
+   "店内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-056",
+   "PRM-057",
+   "PRM-058",
+   "PRM-059"
+  ],
+  "relatedVisuals": [
+   "VIS-078"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 78
+ },
+ {
+  "id": "PRM-061",
+  "code": "B11",
+  "title": "B11 放課後の教室",
+  "category": "BACKGROUND",
+  "folder": "学校",
+  "prompt": "empty school classroom after school, rows of desks and chairs, green blackboard, large windows, orange sunset light, curtains moving slightly, school bags on desks, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "夕日の入る教室",
+  "image": "images/prompts/b11.jpg",
+  "tags": [
+   "教室",
+   "放課後",
+   "夕日"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-062",
+   "PRM-063",
+   "PRM-064",
+   "PRM-065"
+  ],
+  "relatedVisuals": [
+   "VIS-079"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 79
+ },
+ {
+  "id": "PRM-062",
+  "code": "B12",
+  "title": "B12 学校の図書室",
+  "category": "BACKGROUND",
+  "folder": "学校",
+  "prompt": "school library interior, tall wooden bookshelves, long reading tables, green desk lamps, large windows with soft daylight, quiet calm atmosphere, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "静かな本棚の空間",
+  "image": "images/prompts/b12.jpg",
+  "tags": [
+   "図書室",
+   "学校",
+   "本棚"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-061",
+   "PRM-063",
+   "PRM-064",
+   "PRM-065"
+  ],
+  "relatedVisuals": [
+   "VIS-080"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 80
+ },
+ {
+  "id": "PRM-063",
+  "code": "B13",
+  "title": "B13 体育館",
+  "category": "BACKGROUND",
+  "folder": "学校",
+  "prompt": "school gymnasium interior, polished wooden floor with court lines, basketball hoops, folded bleachers, high windows, bright daylight, spacious empty hall, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "広い屋内スポーツ空間",
+  "image": "images/prompts/b13.jpg",
+  "tags": [
+   "体育館",
+   "学校",
+   "屋内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-061",
+   "PRM-062",
+   "PRM-064",
+   "PRM-065"
+  ],
+  "relatedVisuals": [
+   "VIS-081"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 81
+ },
+ {
+  "id": "PRM-064",
+  "code": "B14",
+  "title": "B14 学校の廊下",
+  "category": "BACKGROUND",
+  "folder": "学校",
+  "prompt": "school hallway, rows of lockers, classroom doors, bulletin board with notices, large windows on one side, afternoon sunlight and long shadows, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "窓とロッカーが並ぶ",
+  "image": "images/prompts/b14.jpg",
+  "tags": [
+   "廊下",
+   "学校",
+   "夕方"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-061",
+   "PRM-062",
+   "PRM-063",
+   "PRM-065"
+  ],
+  "relatedVisuals": [
+   "VIS-082"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 82
+ },
+ {
+  "id": "PRM-065",
+  "code": "B15",
+  "title": "B15 理科室",
+  "category": "BACKGROUND",
+  "folder": "学校",
+  "prompt": "school science laboratory, black experiment tables, sinks and faucets, glass flasks and microscopes on shelves, periodic table poster, cool fluorescent lighting, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "実験台と器具の部屋",
+  "image": "images/prompts/b15.jpg",
+  "tags": [
+   "理科室",
+   "学校",
+   "実験"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-061",
+   "PRM-062",
+   "PRM-063",
+   "PRM-064"
+  ],
+  "relatedVisuals": [
+   "VIS-083"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 83
+ },
+ {
+  "id": "PRM-066",
+  "code": "B16",
+  "title": "B16 商店街",
+  "category": "BACKGROUND",
+  "folder": "街・買い物",
+  "prompt": "Japanese shopping street in daytime, small local shops with colorful awnings, bicycles parked along the street, vending machines, clear blue sky, bright sunlight, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "昼の活気ある通り",
+  "image": "images/prompts/b16.jpg",
+  "tags": [
+   "商店街",
+   "昼",
+   "街"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-067",
+   "PRM-068",
+   "PRM-069",
+   "PRM-070"
+  ],
+  "relatedVisuals": [
+   "VIS-084"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 84
+ },
+ {
+  "id": "PRM-067",
+  "code": "B17",
+  "title": "B17 夜の繁華街",
+  "category": "BACKGROUND",
+  "folder": "街・買い物",
+  "prompt": "busy city entertainment district at night, neon signs, illuminated shop windows, wet pavement reflecting colorful lights, tall buildings, light rain, cinematic atmosphere, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "ネオンと濡れた路面",
+  "image": "images/prompts/b17.jpg",
+  "tags": [
+   "繁華街",
+   "夜",
+   "ネオン"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-066",
+   "PRM-068",
+   "PRM-069",
+   "PRM-070"
+  ],
+  "relatedVisuals": [
+   "VIS-085"
+  ],
+  "featured": true,
+  "addedAt": "2026-12-16",
+  "seq": 85
+ },
+ {
+  "id": "PRM-068",
+  "code": "B18",
+  "title": "B18 住宅街の夕方",
+  "category": "BACKGROUND",
+  "folder": "街・買い物",
+  "prompt": "quiet Japanese residential street at sunset, detached houses, utility poles and wires, parked bicycles, orange sky, long shadows, peaceful neighborhood atmosphere, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "家々と電柱の日常風景",
+  "image": "images/prompts/b18.jpg",
+  "tags": [
+   "住宅街",
+   "夕方",
+   "日常"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-066",
+   "PRM-067",
+   "PRM-069",
+   "PRM-070"
+  ],
+  "relatedVisuals": [
+   "VIS-086"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 86
+ },
+ {
+  "id": "PRM-069",
+  "code": "B19",
+  "title": "B19 コンビニ前",
+  "category": "BACKGROUND",
+  "folder": "街・買い物",
+  "prompt": "convenience store exterior at night, bright glass windows, automatic doors, bicycle parking, vending machine beside the entrance, dark street, strong white fluorescent light, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "夜の明るいコンビニ",
+  "image": "images/prompts/b19.jpg",
+  "tags": [
+   "コンビニ",
+   "夜",
+   "街"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-066",
+   "PRM-067",
+   "PRM-068",
+   "PRM-070"
+  ],
+  "relatedVisuals": [
+   "VIS-087"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 87
+ },
+ {
+  "id": "PRM-070",
+  "code": "B20",
+  "title": "B20 ショッピングモール",
+  "category": "BACKGROUND",
+  "folder": "街・買い物",
+  "prompt": "modern shopping mall interior, multi-level atrium, glass railings, escalators, clothing store windows, bright ceiling lights, polished floors, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "吹き抜けのある商業施設",
+  "image": "images/prompts/b20.jpg",
+  "tags": [
+   "ショッピングモール",
+   "屋内",
+   "買い物"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-066",
+   "PRM-067",
+   "PRM-068",
+   "PRM-069"
+  ],
+  "relatedVisuals": [
+   "VIS-088"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 88
+ },
+ {
+  "id": "PRM-071",
+  "code": "B21",
+  "title": "B21 春の公園",
+  "category": "BACKGROUND",
+  "folder": "自然",
+  "prompt": "spring park with cherry blossom trees, wooden benches, paved walking path, green lawn, falling pink petals, clear blue sky, soft morning light, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "桜とベンチのある公園",
+  "image": "images/prompts/b21.jpg",
+  "tags": [
+   "公園",
+   "桜",
+   "春"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-072",
+   "PRM-073",
+   "PRM-074",
+   "PRM-075"
+  ],
+  "relatedVisuals": [
+   "VIS-089"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 89
+ },
+ {
+  "id": "PRM-072",
+  "code": "B22",
+  "title": "B22 夏の海辺",
+  "category": "BACKGROUND",
+  "folder": "自然",
+  "prompt": "sandy beach in summer, turquoise ocean, gentle waves, beach umbrellas, distant lighthouse, white clouds, bright midday sunlight, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "砂浜と青い海",
+  "image": "images/prompts/b22.jpg",
+  "tags": [
+   "海",
+   "夏",
+   "砂浜"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-071",
+   "PRM-073",
+   "PRM-074",
+   "PRM-075"
+  ],
+  "relatedVisuals": [
+   "VIS-090"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 90
+ },
+ {
+  "id": "PRM-073",
+  "code": "B23",
+  "title": "B23 花畑",
+  "category": "BACKGROUND",
+  "folder": "自然",
+  "prompt": "wide flower field on a gentle hill, rows of colorful tulips, windmill in the distance, blue sky with white clouds, bright spring sunlight, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "色とりどりの花の丘",
+  "image": "images/prompts/b23.jpg",
+  "tags": [
+   "花畑",
+   "春",
+   "丘"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-071",
+   "PRM-072",
+   "PRM-074",
+   "PRM-075"
+  ],
+  "relatedVisuals": [
+   "VIS-091"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 91
+ },
+ {
+  "id": "PRM-074",
+  "code": "B24",
+  "title": "B24 川沿いの土手",
+  "category": "BACKGROUND",
+  "folder": "自然",
+  "prompt": "grassy riverbank in late afternoon, calm wide river, steel bridge in the distance, bicycle path, golden sunset light, peaceful rural atmosphere, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "草原と橋のある風景",
+  "image": "images/prompts/b24.jpg",
+  "tags": [
+   "川",
+   "土手",
+   "夕方"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-071",
+   "PRM-072",
+   "PRM-073",
+   "PRM-075"
+  ],
+  "relatedVisuals": [
+   "VIS-092"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 92
+ },
+ {
+  "id": "PRM-075",
+  "code": "B25",
+  "title": "B25 森の小道",
+  "category": "BACKGROUND",
+  "folder": "自然",
+  "prompt": "forest path surrounded by tall green trees, sunlight filtering through leaves, moss-covered stones, small wooden signpost, fresh morning atmosphere, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "木漏れ日の森林",
+  "image": "images/prompts/b25.jpg",
+  "tags": [
+   "森",
+   "小道",
+   "朝"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-071",
+   "PRM-072",
+   "PRM-073",
+   "PRM-074"
+  ],
+  "relatedVisuals": [
+   "VIS-093"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 93
+ },
+ {
+  "id": "PRM-076",
+  "code": "B26",
+  "title": "B26 駅のホーム",
+  "category": "BACKGROUND",
+  "folder": "駅・乗り物",
+  "prompt": "Japanese train station platform, yellow tactile paving, benches, vending machine, station signs, overhead wires, clear morning sky, empty platform, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "電車待ちの日常",
+  "image": "images/prompts/b26.jpg",
+  "tags": [
+   "駅",
+   "ホーム",
+   "朝"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-077",
+   "PRM-078",
+   "PRM-079",
+   "PRM-080"
+  ],
+  "relatedVisuals": [
+   "VIS-094"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 94
+ },
+ {
+  "id": "PRM-077",
+  "code": "B27",
+  "title": "B27 電車の車内",
+  "category": "BACKGROUND",
+  "folder": "駅・乗り物",
+  "prompt": "empty Japanese train interior, rows of blue fabric seats, hanging straps, advertisements above windows, sunlight streaming through windows, clean bright atmosphere, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "空席の並ぶ車両",
+  "image": "images/prompts/b27.jpg",
+  "tags": [
+   "電車",
+   "車内",
+   "昼"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-076",
+   "PRM-078",
+   "PRM-079",
+   "PRM-080"
+  ],
+  "relatedVisuals": [
+   "VIS-095"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 95
+ },
+ {
+  "id": "PRM-078",
+  "code": "B28",
+  "title": "B28 バス停",
+  "category": "BACKGROUND",
+  "folder": "駅・乗り物",
+  "prompt": "bus stop on a quiet street after rain, glass shelter, bench, route sign, wet pavement, puddles reflecting the sky, soft cloudy light, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "雨上がりのバス停",
+  "image": "images/prompts/b28.jpg",
+  "tags": [
+   "バス停",
+   "雨上がり",
+   "街"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-076",
+   "PRM-077",
+   "PRM-079",
+   "PRM-080"
+  ],
+  "relatedVisuals": [
+   "VIS-096"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 96
+ },
+ {
+  "id": "PRM-079",
+  "code": "B29",
+  "title": "B29 空港ターミナル",
+  "category": "BACKGROUND",
+  "folder": "駅・乗り物",
+  "prompt": "modern airport terminal interior, huge glass windows, rows of seats, departure boards, polished floor, airplanes visible outside, bright daylight, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "大きな窓と出発ロビー",
+  "image": "images/prompts/b29.jpg",
+  "tags": [
+   "空港",
+   "昼",
+   "旅行"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-076",
+   "PRM-077",
+   "PRM-078",
+   "PRM-080"
+  ],
+  "relatedVisuals": [
+   "VIS-097"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 97
+ },
+ {
+  "id": "PRM-080",
+  "code": "B30",
+  "title": "B30 地下鉄の駅",
+  "category": "BACKGROUND",
+  "folder": "駅・乗り物",
+  "prompt": "underground subway station, tiled walls, platform screen doors, benches, route maps, fluorescent lighting, clean urban atmosphere, empty platform, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "タイルと蛍光灯の地下空間",
+  "image": "images/prompts/b30.jpg",
+  "tags": [
+   "地下鉄",
+   "駅",
+   "屋内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-076",
+   "PRM-077",
+   "PRM-078",
+   "PRM-079"
+  ],
+  "relatedVisuals": [
+   "VIS-098"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 98
+ },
+ {
+  "id": "PRM-081",
+  "code": "B31",
+  "title": "B31 ホテルの客室",
+  "category": "BACKGROUND",
+  "folder": "ホテル・旅館",
+  "prompt": "luxury hotel room at night, large bed with white linens, bedside lamps, desk and armchair, floor-to-ceiling window with city night view, warm elegant lighting, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "高層階の夜景付き",
+  "image": "images/prompts/b31.jpg",
+  "tags": [
+   "ホテル",
+   "夜景",
+   "客室"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-082",
+   "PRM-083",
+   "PRM-084"
+  ],
+  "relatedVisuals": [
+   "VIS-099"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 99
+ },
+ {
+  "id": "PRM-082",
+  "code": "B32",
+  "title": "B32 旅館の和室",
+  "category": "BACKGROUND",
+  "folder": "ホテル・旅館",
+  "prompt": "Japanese ryokan room, tatami floor, futon bedding, low table with tea set, shoji windows, small private garden outside, soft evening light, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "温泉旅館の落ち着いた部屋",
+  "image": "images/prompts/b32.jpg",
+  "tags": [
+   "旅館",
+   "和室",
+   "夕方"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-081",
+   "PRM-083",
+   "PRM-084"
+  ],
+  "relatedVisuals": [
+   "VIS-100"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 100
+ },
+ {
+  "id": "PRM-083",
+  "code": "B33",
+  "title": "B33 露天風呂",
+  "category": "BACKGROUND",
+  "folder": "ホテル・旅館",
+  "prompt": "outdoor Japanese onsen hot spring, natural rock bath, rising steam, bamboo fence, maple trees, soft morning mist, tranquil atmosphere, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "湯気と岩の温泉",
+  "image": "images/prompts/b33.jpg",
+  "tags": [
+   "温泉",
+   "露天風呂",
+   "朝"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-081",
+   "PRM-082",
+   "PRM-084"
+  ],
+  "relatedVisuals": [
+   "VIS-101"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 101
+ },
+ {
+  "id": "PRM-084",
+  "code": "B34",
+  "title": "B34 ホテルのロビー",
+  "category": "BACKGROUND",
+  "folder": "ホテル・旅館",
+  "prompt": "grand hotel lobby, marble floor, large chandelier, elegant sofas, reception desk, tall pillars, warm golden lighting, luxurious atmosphere, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "大理石とシャンデリア",
+  "image": "images/prompts/b34.jpg",
+  "tags": [
+   "ホテル",
+   "ロビー",
+   "夜"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-081",
+   "PRM-082",
+   "PRM-083"
+  ],
+  "relatedVisuals": [
+   "VIS-102"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 102
+ },
+ {
+  "id": "PRM-085",
+  "code": "B35",
+  "title": "B35 オフィス",
+  "category": "BACKGROUND",
+  "folder": "公共施設",
+  "prompt": "modern office interior, rows of desks with computers, office chairs, whiteboards, large windows with city view, bright daytime lighting, clean professional atmosphere, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "デスクが並ぶ仕事場",
+  "image": "images/prompts/b35.jpg",
+  "tags": [
+   "オフィス",
+   "昼",
+   "仕事"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-086",
+   "PRM-087",
+   "PRM-088",
+   "PRM-089"
+  ],
+  "relatedVisuals": [
+   "VIS-103"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 103
+ },
+ {
+  "id": "PRM-086",
+  "code": "B36",
+  "title": "B36 病院の待合室",
+  "category": "BACKGROUND",
+  "folder": "公共施設",
+  "prompt": "hospital waiting room, rows of blue chairs, reception counter, wall clock, large windows, white walls, soft fluorescent lighting, clean calm atmosphere, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "白く清潔な空間",
+  "image": "images/prompts/b36.jpg",
+  "tags": [
+   "病院",
+   "待合室",
+   "屋内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-085",
+   "PRM-087",
+   "PRM-088",
+   "PRM-089"
+  ],
+  "relatedVisuals": [
+   "VIS-104"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 104
+ },
+ {
+  "id": "PRM-087",
+  "code": "B37",
+  "title": "B37 公立図書館",
+  "category": "BACKGROUND",
+  "folder": "公共施設",
+  "prompt": "public library interior, tall bookshelves, long wooden reading tables, desk lamps, large arched windows, warm afternoon light, quiet atmosphere, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "高い本棚と閲覧席",
+  "image": "images/prompts/b37.jpg",
+  "tags": [
+   "図書館",
+   "本棚",
+   "夕方"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-085",
+   "PRM-086",
+   "PRM-088",
+   "PRM-089"
+  ],
+  "relatedVisuals": [
+   "VIS-105"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 105
+ },
+ {
+  "id": "PRM-088",
+  "code": "B38",
+  "title": "B38 美術館",
+  "category": "BACKGROUND",
+  "folder": "公共施設",
+  "prompt": "art museum gallery, white walls with framed paintings, wooden bench in the center, skylight ceiling, polished floor, soft even lighting, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "白壁と絵画の展示室",
+  "image": "images/prompts/b38.jpg",
+  "tags": [
+   "美術館",
+   "絵画",
+   "屋内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-085",
+   "PRM-086",
+   "PRM-087",
+   "PRM-089"
+  ],
+  "relatedVisuals": [
+   "VIS-106"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 106
+ },
+ {
+  "id": "PRM-089",
+  "code": "B39",
+  "title": "B39 郵便局",
+  "category": "BACKGROUND",
+  "folder": "公共施設",
+  "prompt": "small Japanese post office interior, service counters, red post box near the entrance, waiting chairs, posters on the wall, bright fluorescent lighting, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "カウンターのある日常施設",
+  "image": "images/prompts/b39.jpg",
+  "tags": [
+   "郵便局",
+   "日常",
+   "屋内"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-085",
+   "PRM-086",
+   "PRM-087",
+   "PRM-088"
+  ],
+  "relatedVisuals": [
+   "VIS-107"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 107
+ },
+ {
+  "id": "PRM-090",
+  "code": "B40",
+  "title": "B40 田舎の田園風景",
+  "category": "BACKGROUND",
+  "folder": "街並み",
+  "prompt": "Japanese countryside landscape, green rice fields, narrow farm road, traditional houses, mountains in the distance, blue summer sky with white clouds, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "田んぼと山の風景",
+  "image": "images/prompts/b40.jpg",
+  "tags": [
+   "田舎",
+   "田んぼ",
+   "夏"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-091",
+   "PRM-092",
+   "PRM-093",
+   "PRM-094",
+   "PRM-095"
+  ],
+  "relatedVisuals": [
+   "VIS-108"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 108
+ },
+ {
+  "id": "PRM-091",
+  "code": "B41",
+  "title": "B41 京都の古い町並み",
+  "category": "BACKGROUND",
+  "folder": "街並み",
+  "prompt": "old Kyoto street, traditional wooden machiya houses, stone-paved road, paper lanterns, tiled roofs, soft evening light, historic atmosphere, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "木造家屋が並ぶ通り",
+  "image": "images/prompts/b41.jpg",
+  "tags": [
+   "京都",
+   "町並み",
+   "夕方"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-090",
+   "PRM-092",
+   "PRM-093",
+   "PRM-094",
+   "PRM-095"
+  ],
+  "relatedVisuals": [
+   "VIS-109"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 109
+ },
+ {
+  "id": "PRM-092",
+  "code": "B42",
+  "title": "B42 沖縄の街並み",
+  "category": "BACKGROUND",
+  "folder": "街並み",
+  "prompt": "Okinawan street in summer, white concrete houses with red tile roofs, hibiscus flowers, stone walls, bright blue sky, strong sunlight, tropical atmosphere, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "白い建物と青空",
+  "image": "images/prompts/b42.jpg",
+  "tags": [
+   "沖縄",
+   "夏",
+   "街並み"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-090",
+   "PRM-091",
+   "PRM-093",
+   "PRM-094",
+   "PRM-095"
+  ],
+  "relatedVisuals": [
+   "VIS-110"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 110
+ },
+ {
+  "id": "PRM-093",
+  "code": "B43",
+  "title": "B43 パリのカフェ通り",
+  "category": "BACKGROUND",
+  "folder": "街並み",
+  "prompt": "Parisian street with outdoor cafe tables, stone buildings with balconies, striped awnings, cobblestone road, warm afternoon light, romantic European atmosphere, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "石造りの建物とテラス席",
+  "image": "images/prompts/b43.jpg",
+  "tags": [
+   "パリ",
+   "カフェ",
+   "海外"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-090",
+   "PRM-091",
+   "PRM-092",
+   "PRM-094",
+   "PRM-095"
+  ],
+  "relatedVisuals": [
+   "VIS-111"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 111
+ },
+ {
+  "id": "PRM-094",
+  "code": "B44",
+  "title": "B44 ニューヨークの街角",
+  "category": "BACKGROUND",
+  "folder": "街並み",
+  "prompt": "New York City street corner, tall brick and glass buildings, yellow taxis, traffic lights, crosswalks, steam rising from a manhole, late afternoon light, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "高層ビルと黄色いタクシー",
+  "image": "images/prompts/b44.jpg",
+  "tags": [
+   "ニューヨーク",
+   "街角",
+   "海外"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-090",
+   "PRM-091",
+   "PRM-092",
+   "PRM-093",
+   "PRM-095"
+  ],
+  "relatedVisuals": [
+   "VIS-112"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 112
+ },
+ {
+  "id": "PRM-095",
+  "code": "B45",
+  "title": "B45 ロンドンの住宅街",
+  "category": "BACKGROUND",
+  "folder": "街並み",
+  "prompt": "London residential street, red brick townhouses, black iron fences, red telephone box, overcast sky, wet pavement, calm British atmosphere, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "レンガ造りの家並み",
+  "image": "images/prompts/b45.jpg",
+  "tags": [
+   "ロンドン",
+   "住宅街",
+   "海外"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-090",
+   "PRM-091",
+   "PRM-092",
+   "PRM-093",
+   "PRM-094"
+  ],
+  "relatedVisuals": [
+   "VIS-113"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 113
+ },
+ {
+  "id": "PRM-096",
+  "code": "B46",
+  "title": "B46 スーパーマーケット",
+  "category": "BACKGROUND",
+  "folder": "日常・季節",
+  "prompt": "supermarket interior, aisles of colorful packaged food, fresh vegetable section, refrigerated shelves, bright ceiling lights, clean polished floor, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "商品棚が並ぶ店内",
+  "image": "images/prompts/b46.jpg",
+  "tags": [
+   "スーパー",
+   "店内",
+   "日常"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-097",
+   "PRM-098",
+   "PRM-099",
+   "PRM-100"
+  ],
+  "relatedVisuals": [
+   "VIS-114"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 114
+ },
+ {
+  "id": "PRM-097",
+  "code": "B47",
+  "title": "B47 本屋",
+  "category": "BACKGROUND",
+  "folder": "日常・季節",
+  "prompt": "bookstore interior, wooden shelves filled with books, display table with new releases, reading corner with armchairs, warm lighting, cozy atmosphere, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "新刊棚のある書店",
+  "image": "images/prompts/b47.jpg",
+  "tags": [
+   "本屋",
+   "店内",
+   "本棚"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-096",
+   "PRM-098",
+   "PRM-099",
+   "PRM-100"
+  ],
+  "relatedVisuals": [
+   "VIS-115"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 115
+ },
+ {
+  "id": "PRM-098",
+  "code": "B48",
+  "title": "B48 コインランドリー",
+  "category": "BACKGROUND",
+  "folder": "日常・季節",
+  "prompt": "coin laundry interior at night, rows of white washing machines and dryers, plastic chairs, bright fluorescent lights, large glass windows showing dark street, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "洗濯機が並ぶ夜の店",
+  "image": "images/prompts/b48.jpg",
+  "tags": [
+   "コインランドリー",
+   "夜",
+   "日常"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-096",
+   "PRM-097",
+   "PRM-099",
+   "PRM-100"
+  ],
+  "relatedVisuals": [
+   "VIS-116"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 116
+ },
+ {
+  "id": "PRM-099",
+  "code": "B49",
+  "title": "B49 屋上",
+  "category": "BACKGROUND",
+  "folder": "日常・季節",
+  "prompt": "school rooftop at sunset, chain-link fence, water tank, concrete floor, orange and purple sky, city skyline in the distance, nostalgic atmosphere, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "夕焼けとフェンスのある屋上",
+  "image": "images/prompts/b49.jpg",
+  "tags": [
+   "屋上",
+   "夕焼け",
+   "学校"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-096",
+   "PRM-097",
+   "PRM-098",
+   "PRM-100"
+  ],
+  "relatedVisuals": [
+   "VIS-117"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 117
+ },
+ {
+  "id": "PRM-100",
+  "code": "B50",
+  "title": "B50 夏祭りの屋台通り",
+  "category": "BACKGROUND",
+  "folder": "日常・季節",
+  "prompt": "Japanese summer festival street at night, rows of food stalls, red paper lanterns, string lights, shrine gate in the distance, warm festive lighting, no people",
+  "negative": "people, person, character, face, hands, clothing, animals, deformed architecture, distorted furniture, blurry, low quality, watermark, text, logo",
+  "description": "提灯と屋台の夜",
+  "image": "images/prompts/b50.jpg",
+  "tags": [
+   "夏祭り",
+   "屋台",
+   "夜"
+  ],
+  "relatedCharacters": [],
+  "relatedPrompts": [
+   "PRM-096",
+   "PRM-097",
+   "PRM-098",
+   "PRM-099"
+  ],
+  "relatedVisuals": [
+   "VIS-118"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 118
+ },
+ {
+  "id": "PRM-101",
+  "code": "RECORD 005",
+  "title": "CHRONO（クロノ — ABYSS NO.01）",
+  "category": "CHARACTER",
+  "folder": "ABYSS",
+  "prompt": "slender young adult man in his late 20s, handsome refined facial features, silver hair, pale skin, emotionless expression, cold eyes, neatly styled hair, subtle floating silver hair strands, zero gravity hair, plain white t-shirt with black printed number \"01\" on chest",
+  "negative": "",
+  "description": "ABYSS SUBJECT — NO.01 · EUCLID",
+  "image": "images/characters/chrono.jpg",
+  "tags": [
+   "ABYSS",
+   "CHRONO"
+  ],
+  "relatedCharacters": [
+   "CHR-005"
+  ],
+  "relatedPrompts": [
+   "PRM-102",
+   "PRM-103",
+   "PRM-104",
+   "PRM-105",
+   "PRM-106",
+   "PRM-107"
+  ],
+  "relatedVisuals": [
+   "VIS-005"
+  ],
+  "featured": true,
+  "addedAt": "2026-12-16",
+  "seq": 119
+ },
+ {
+  "id": "PRM-102",
+  "code": "RECORD 006",
+  "title": "ALICE（アリス — ABYSS NO.04）",
+  "category": "CHARACTER",
+  "folder": "ABYSS",
+  "prompt": "young teenage girl, long straight black hair, pale bluish skin, large innocent eyes, delicate facial features, innocent unsettling smile, oversized plain white t-shirt with black printed number \"04\" on chest, oversized sleeves, eerie supernatural shadow",
+  "negative": "",
+  "description": "ABYSS SUBJECT — NO.04 · KETER",
+  "image": "images/characters/alice.jpg",
+  "tags": [
+   "ABYSS",
+   "ALICE"
+  ],
+  "relatedCharacters": [
+   "CHR-006"
+  ],
+  "relatedPrompts": [
+   "PRM-101",
+   "PRM-103",
+   "PRM-104",
+   "PRM-105",
+   "PRM-106",
+   "PRM-107"
+  ],
+  "relatedVisuals": [
+   "VIS-006"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 120
+ },
+ {
+  "id": "PRM-103",
+  "code": "RECORD 007",
+  "title": "NOX（ノクス — ABYSS NO.07）",
+  "category": "CHARACTER",
+  "folder": "ABYSS",
+  "prompt": "thin teenage boy in his late teens, hunched posture, messy black hair, disheveled hair, pale skin, tired eyes, heavy dark circles under eyes, gloomy expression, plain white t-shirt with black printed number \"07\" on chest, black ink-like shadow staining the bottom hem of shirt, smoky black shadow tendrils",
+  "negative": "",
+  "description": "ABYSS SUBJECT — NO.07 · EUCLID",
+  "image": "images/characters/nox.jpg",
+  "tags": [
+   "ABYSS",
+   "NOX"
+  ],
+  "relatedCharacters": [
+   "CHR-007"
+  ],
+  "relatedPrompts": [
+   "PRM-101",
+   "PRM-102",
+   "PRM-104",
+   "PRM-105",
+   "PRM-106",
+   "PRM-107"
+  ],
+  "relatedVisuals": [
+   "VIS-007"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 121
+ },
+ {
+  "id": "PRM-104",
+  "code": "RECORD 008",
+  "title": "ALIAS-2025（仮名2025 — ABYSS NO.09）",
+  "category": "CHARACTER",
+  "folder": "ABYSS",
+  "prompt": "androgynous beautiful young individual, ambiguous gender, age indeterminate, delicate symmetrical facial features, pale skin, medium-length hair, vacant unfocused eyes, emotionless expression, plain white t-shirt with red printed number \"2025\" on chest, subtle red digital glitch artifacts, red pixel distortion, faint horizontal scanline interference",
+  "negative": "",
+  "description": "ABYSS SUBJECT — NO.09 · APOLLYON",
+  "image": "images/characters/alias.jpg",
+  "tags": [
+   "ABYSS",
+   "ALIAS-2025"
+  ],
+  "relatedCharacters": [
+   "CHR-008"
+  ],
+  "relatedPrompts": [
+   "PRM-101",
+   "PRM-102",
+   "PRM-103",
+   "PRM-105",
+   "PRM-106",
+   "PRM-107"
+  ],
+  "relatedVisuals": [
+   "VIS-008"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 122
+ },
+ {
+  "id": "PRM-105",
+  "code": "RECORD 009",
+  "title": "ECHO（エコー — ABYSS NO.11）",
+  "category": "CHARACTER",
+  "folder": "ABYSS",
+  "prompt": "slender young adult woman in her early 20s, long dark hair, long bangs covering her eyes, pale skin, bluish pale lips, slightly parted lips, whispering expression, worn-out appearance, plain white t-shirt with black printed number \"11\" on chest, stretched loose neckline, subtle sound wave distortion, faint air distortion ripples, delicate visual noise",
+  "negative": "",
+  "description": "ABYSS SUBJECT — NO.11 · EUCLID",
+  "image": "images/characters/echo.jpg",
+  "tags": [
+   "ABYSS",
+   "ECHO"
+  ],
+  "relatedCharacters": [
+   "CHR-009"
+  ],
+  "relatedPrompts": [
+   "PRM-101",
+   "PRM-102",
+   "PRM-103",
+   "PRM-104",
+   "PRM-106",
+   "PRM-107"
+  ],
+  "relatedVisuals": [
+   "VIS-009"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 123
+ },
+ {
+  "id": "PRM-106",
+  "code": "RECORD 010",
+  "title": "REPLICA（レプリカ — ABYSS NO.13）",
+  "category": "CHARACTER",
+  "folder": "ABYSS",
+  "prompt": "young adult person around 20 years old, gender ambiguous, beautiful symmetrical face, perfectly balanced facial features, pale skin, lifeless mirror-like eyes, blank expression, emotionless stare, plain white t-shirt with black printed number \"13\" on chest, subtle uncanny facial symmetry",
+  "negative": "",
+  "description": "ABYSS SUBJECT — NO.13 · KETER",
+  "image": "images/characters/replica.jpg",
+  "tags": [
+   "ABYSS",
+   "REPLICA"
+  ],
+  "relatedCharacters": [
+   "CHR-010"
+  ],
+  "relatedPrompts": [
+   "PRM-101",
+   "PRM-102",
+   "PRM-103",
+   "PRM-104",
+   "PRM-105",
+   "PRM-107"
+  ],
+  "relatedVisuals": [
+   "VIS-010"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 124
+ },
+ {
+  "id": "PRM-107",
+  "code": "RECORD 011",
+  "title": "VEIL（ヴェール — ABYSS NO.15）",
+  "category": "CHARACTER",
+  "folder": "ABYSS",
+  "prompt": "beautiful young adult woman in her mid 20s, elegant appearance, soft delicate facial features, pale skin, peaceful expression, closed eyes, gentle serene smile, saint-like beauty, plain clean white t-shirt with black printed number \"15\" on chest, subtle inverted color aura, pale negative film color effect, faint unnatural halo",
+  "negative": "",
+  "description": "ABYSS SUBJECT — NO.15 · KETER",
+  "image": "images/characters/veil.jpg",
+  "tags": [
+   "ABYSS",
+   "VEIL"
+  ],
+  "relatedCharacters": [
+   "CHR-011"
+  ],
+  "relatedPrompts": [
+   "PRM-101",
+   "PRM-102",
+   "PRM-103",
+   "PRM-104",
+   "PRM-105",
+   "PRM-106"
+  ],
+  "relatedVisuals": [
+   "VIS-011"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 125
+ },
+ {
+  "id": "PRM-108",
+  "code": "RECORD 012",
+  "title": "GRAVITY（グラビティ — ABYSS NO.19）",
+  "category": "CHARACTER",
+  "folder": "ABYSS",
+  "prompt": "teenage boy in his late teens, short dark hair, neatly cut hair, sharp eyes, calm expression, slender athletic build, pale skin, plain white t-shirt with black printed number \"19\" on chest, upward floating hair strands, shirt fabric subtly lifted by unnatural gravitational force",
+  "negative": "",
+  "description": "ABYSS SUBJECT — NO.19 · KETER",
+  "image": "images/characters/gravity.jpg",
+  "tags": [
+   "ABYSS",
+   "GRAVITY"
+  ],
+  "relatedCharacters": [
+   "CHR-012"
+  ],
+  "relatedPrompts": [
+   "PRM-101",
+   "PRM-102",
+   "PRM-103",
+   "PRM-104",
+   "PRM-105",
+   "PRM-106"
+  ],
+  "relatedVisuals": [
+   "VIS-012"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 126
+ },
+ {
+  "id": "PRM-109",
+  "code": "RECORD 013",
+  "title": "ORACLE（オラクル — ABYSS NO.24）",
+  "category": "CHARACTER",
+  "folder": "ABYSS",
+  "prompt": "teenage boy in his mid teens, short white hair, pale skin, intelligent cold eyes, composed expression, delicate youthful facial features, plain white t-shirt with black printed number \"24\" on chest, thin monitoring sensor wires attached to neck and arms, small medical monitoring electrodes, faint mathematical symbols",
+  "negative": "",
+  "description": "ABYSS SUBJECT — NO.24 · SAFE",
+  "image": "images/characters/oracle.jpg",
+  "tags": [
+   "ABYSS",
+   "ORACLE"
+  ],
+  "relatedCharacters": [
+   "CHR-013"
+  ],
+  "relatedPrompts": [
+   "PRM-101",
+   "PRM-102",
+   "PRM-103",
+   "PRM-104",
+   "PRM-105",
+   "PRM-106"
+  ],
+  "relatedVisuals": [
+   "VIS-013"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 127
+ },
+ {
+  "id": "PRM-110",
+  "code": "RECORD 014",
+  "title": "ABYSS CORE（アビス・コア — ABYSS NO.99）",
+  "category": "CHARACTER",
+  "folder": "ABYSS",
+  "prompt": "small childlike figure, petite slender build, youthful appearance, delicate facial features, pale skin, innocent expression, unreadable eyes, emotionless gaze, oversized plain white t-shirt with black printed number \"99\" on chest, faint glowing red particles, subtle crimson light, microscopic digital noise, mysterious red aura",
+  "negative": "",
+  "description": "ABYSS SUBJECT — NO.99 · APOLLYON",
+  "image": "images/characters/core.jpg",
+  "tags": [
+   "ABYSS",
+   "ABYSS CORE"
+  ],
+  "relatedCharacters": [
+   "CHR-014"
+  ],
+  "relatedPrompts": [
+   "PRM-101",
+   "PRM-102",
+   "PRM-103",
+   "PRM-104",
+   "PRM-105",
+   "PRM-106"
+  ],
+  "relatedVisuals": [
+   "VIS-014"
+  ],
+  "featured": false,
+  "addedAt": "2026-12-16",
+  "seq": 128
+ }
+]
